@@ -1,0 +1,23 @@
+economy https://egov.kg/ru/ministry/economy/news robots 307
+agriculture https://agro.gov.kg/ robots 301
+economy https://egov.kg/en/ministry/economy robots 307
+parliament https://kenesh.kg/ru/posts/news 200 https://kenesh.kg/ru/posts/news 6629 links 8 rss []
+finance https://egov.kg/ru/ministry/finance/news robots 307
+digital https://digital.gov.kg/ Server error '502 Bad Gateway' for url 'https://digital.gov.kg/robots.txt'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502
+parliament https://kenesh.kg/ 200 https://kenesh.kg/ 6629 links 8 rss []
+digital https://egov.kg/ru/ministry/digital/news robots 307
+agriculture https://egov.kg/ru/ministry/agriculture/news robots 307
+digital https://digital.gov.kg/novosti/ Server error '502 Bad Gateway' for url 'https://digital.gov.kg/robots.txt'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502
+finance https://minfin.kg/ [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)
+cabinet https://www.gov.kg/ru/post/all [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)
+president https://president.kg/ru/sobytiya robots disallow
+president https://president.kg/ robots disallow
+cabinet https://www.gov.kg/ru [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)
+cabinet https://www.gov.kg/en [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)
+cabinet https://www.gov.kg/ [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)
+nbkr https://www.nbkr.kg/all_news.jsp?lang=RUS&news_type=news-main 200 https://www.nbkr.kg/all_news.jsp?lang=RUS&news_type=news-main 978472 links 439 rss []
+nbkr https://www.nbkr.kg/index.jsp?lang=RUS 200 https://www.nbkr.kg/index.jsp?lang=RUS 118650 links 242 rss []
+nbkr https://www.nbkr.kg/index.jsp?lang=ENG 200 https://www.nbkr.kg/index.jsp?lang=ENG 91678 links 239 rss []
+economy https://mineconom.gov.kg/ _ssl.c:983: The handshake operation timed out
