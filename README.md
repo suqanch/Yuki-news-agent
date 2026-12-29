@@ -14,11 +14,19 @@
 
 Kyrgyzstan · Government · Development Partnerships · Economy · Politics
 
-[Results](#results) · [How it works](#how-it-works) · [Coverage](#coverage) · [Briefing example](#briefing-example) · [Demo](#demo)
+[Results](#results) · [How it works](#how-it-works) · [Coverage](#coverage) · [Briefing example](#briefing-example) · [Demo video](#live-crawler-demo)
 
 </div>
 
 ---
+
+## Live crawler demo
+
+[![Animated preview of the English UNDP crawler demo](assets/readme/crawler-demo-en-preview.gif)](assets/readme/crawler-demo-en.mp4)
+
+[Watch the full English recording (2:19, MP4)](assets/readme/crawler-demo-en.mp4) · 48-hour run across 3 sources · 41 articles in the window · 8 items for review
+
+[Installation and setup guide](undp-crawler/docs/DEMO_SETUP.md) · From `undp-crawler/`, run `./demo.sh` for the English display.
 
 ## The idea in one minute
 
@@ -58,52 +66,25 @@ Every day, government announcements, news stories and international cooperation 
 
 ### From public websites to the management desk
 
-```mermaid
-flowchart TD
-    subgraph S["01  ·  Public information radar"]
-        direction LR
-        S1["Government / parliament / central bank"]
-        S2["Donors / United Nations"]
-        S3["News media"]
-        S4["RSS / social channels"]
-    end
-    subgraph C["02  ·  Collection and data preparation  |  Implemented, partial coverage"]
-        direction TB
-        W["HTTPX + Scrapling<br/>Download pages and public API data"]
-        P["Extract articles<br/>Title · text · language · date · link"]
-        Q{"Date and content checks"}
-        Z[("531 article records · JSON ZIP")]
-        R["Review queue<br/>Date conflicts / content issues"]
-        W --> P --> Q
-        Q -->|"Meets current rules"| Z
-        Q -->|"Insufficient evidence"| R
-    end
-    subgraph A["03  ·  AI briefing workflow  |  Skill prepared, integration pending"]
-        direction TB
-        E["Select important news<br/>Group the same events across languages and sources"]
-        F["Facts and evidence<br/>Original links and supporting paragraphs"]
-        D["Seven-section English draft<br/>Facts · implications · suggested actions"]
-        E -.-> F -.-> D
-    end
-    H["04  ·  Human management review<br/>Approve before use; no automatic distribution"]
-    S --> W
-    Z -.->|"ZIP + briefing-writing Skill"| E
-    D -.-> H
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/architecture-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/architecture-en-light.svg">
+  <img alt="Public sources, collection, JSON package, planned AI workflow and human review" src="assets/readme/architecture-en-light.svg" width="100%">
+</picture>
 
-    classDef source fill:#E0F2FE,stroke:#0284C7,color:#0C4A6E,stroke-width:1px;
-    classDef ready fill:#DCFCE7,stroke:#16A34A,color:#14532D,stroke-width:2px;
-    classDef planned fill:#DBEAFE,stroke:#2563EB,color:#1E3A8A,stroke-width:2px,stroke-dasharray:5 3;
-    classDef review fill:#FEF3C7,stroke:#D97706,color:#78350F,stroke-width:2px;
-    class S1,S2,S3,S4 source;
-    class W,P,Q,Z ready;
-    class E,F,D planned;
-    class R,H review;
-    style S fill:#F0F9FF,stroke:#7DD3FC,color:#075985,stroke-width:1px;
-    style C fill:#F0FDF4,stroke:#86EFAC,color:#14532D,stroke-width:1px;
-    style A fill:#EFF6FF,stroke:#93C5FD,color:#1E3A8A,stroke-width:1px;
-```
+**Green:** collection implemented (partial coverage) · **Blue / dashed:** AI briefing workflow pending validation · **Amber:** coverage gaps or human review.
 
-**🟢 Green / solid lines:** implemented with actual collection results　 **🔵 Blue / dashed lines:** intended AI workflow, pending end-to-end validation　 **🟠 Amber:** human review
+### Representative public sources
+
+These are actual original links from the historical collection package. Select a source to open a representative article. Public pages may change or become unavailable.
+
+| Government portal | Parliament | Central bank | Media |
+| :---: | :---: | :---: | :---: |
+| [egov.kg](https://egov.kg/ru/ministry/agriculture/news/53854) | [kenesh.kg](https://kenesh.kg/ru/posts/19409) | [nbkr.kg](https://www.nbkr.kg/newsout.jsp?&item=30&lang=RUS&material=135592) | [Kabar](https://ru.kabar.kg/news/dlya-30-proftexuchilishh-kyrgyzstana-zakupyat-60-uchebnyx-avtomobilej/) · [24.kg](https://24.kg/en/article/kyrgyzstan-steps-up-efforts-to-curb-illegal-fundraising-in-schools) |
+| Agricultural financing | Parliamentary legislation | Official bank releases | Local education and public affairs |
+| 17 Dec historical record | 17 Dec historical record | 17 Dec historical record | 17 Dec historical records |
+
+> The links above refer to actual historical collection records. For current website presentation, open the original publisher page.
 
 ### Two tools, explained simply
 
@@ -116,12 +97,11 @@ Python connects these tools and runs the appropriate collection routine for each
 
 ## Coverage
 
-```mermaid
-pie showData
-    title Composition of the 531 collected records
-    "Media" : 506
-    "Government, parliament and central bank" : 25
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/coverage-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/coverage-en-light.svg">
+  <img alt="531 article records by source category" src="assets/readme/coverage-en-light.svg" width="100%">
+</picture>
 
 | Source group | Entries surveyed | Collected records | Current position |
 | --- | ---: | ---: | --- |
@@ -164,22 +144,11 @@ This walkthrough uses an actual downloaded Ministry of Agriculture article. It i
 | 📂 Where it belongs | Primarily Economic and Financial Developments; Government Developments may cite the same fact where useful, without repeating the article. |
 | 💡 Potential relevance for UNDP | A lead for understanding agricultural financing policy. Further evidence would be needed to assess possible cooperation. The article does not establish UNDP involvement. |
 
-```mermaid
-flowchart LR
-    A["News in different languages"] --> B["One event record"]
-    B --> C["Verified facts + source evidence"]
-    C --> D["Primary fact section<br/>Economy, government, donors or politics"]
-    D --> E["Executive summary and UNDP implications"]
-    E --> F["Human review"]
-    classDef input fill:#E0F2FE,stroke:#0284C7,color:#0C4A6E;
-    classDef evidence fill:#DCFCE7,stroke:#16A34A,color:#14532D,stroke-width:2px;
-    classDef output fill:#DBEAFE,stroke:#2563EB,color:#1E3A8A;
-    classDef human fill:#FEF3C7,stroke:#D97706,color:#78350F;
-    class A,B input;
-    class C evidence;
-    class D,E output;
-    class F human;
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/evidence-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/evidence-en-light.svg">
+  <img alt="Article to event to facts and draft briefing" src="assets/readme/evidence-en-light.svg" width="100%">
+</picture>
 
 This is the processing logic laid out in the prepared briefing Skill (instructions for the AI assistant). Actual cross-source event grouping and section generation still require validation.
 
@@ -199,19 +168,11 @@ Facts are organised in sections 02–05 first. The summary, implications and pro
 
 ## Next steps
 
-```mermaid
-flowchart LR
-    A["✓ Collection POC<br/>531 article records"] --> B["✓ Data delivery<br/>ZIP + briefing Skill"]
-    B -.-> C["Next<br/>Crawler reliability and data quality"]
-    C -.-> D["Then<br/>AI assistant integration test"]
-    D -.-> E["Later<br/>High-value sources and scheduled runs"]
-    classDef done fill:#DCFCE7,stroke:#16A34A,color:#14532D,stroke-width:2px;
-    classDef next fill:#FEF3C7,stroke:#D97706,color:#78350F,stroke-width:2px;
-    classDef future fill:#E2E8F0,stroke:#64748B,color:#334155,stroke-dasharray:5 3;
-    class A,B done;
-    class C next;
-    class D,E future;
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/roadmap-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/roadmap-en-light.svg">
+  <img alt="Project progress and next steps" src="assets/readme/roadmap-en-light.svg" width="100%">
+</picture>
 
 **The immediate priority is not to expand the watchlist further**, but to make the existing crawler more dependable:
 

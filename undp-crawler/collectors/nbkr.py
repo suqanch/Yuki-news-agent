@@ -35,6 +35,7 @@ def _fetch_page(ctx: CollectionContext, host: str, url: str) -> httpx.Response:
         fallback = ctx.access.get(url, tries=2)
         return httpx.Response(200, content=fallback.content)
     if result.status == 429:
+        ctx.access.blocked.add(host)
         raise RuntimeError("429 stop bank")
     if result.status != 200:
         raise ValueError(str(result.status))

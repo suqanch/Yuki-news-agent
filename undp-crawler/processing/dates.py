@@ -29,3 +29,28 @@ def normalize_published_at(raw: str | None) -> tuple[str | None, bool]:
         if timestamp.tzinfo
         else timestamp.replace(tzinfo=TIMEZONE)
     ).isoformat(), bool(timestamp.tzinfo)
+
+
+def listing_day(raw: str) -> str | None:
+    """解析 UNCT 英俄日期节点，支持全年月份。"""
+    value = " ".join(raw.lower().split())
+    try:
+        stamp, _ = normalize_published_at(value)
+        if stamp:
+            return stamp[:10]
+    except ValueError:
+        pass
+    months = (
+        "january января", "february февраля", "march марта", "april апреля",
+        "may мая", "june июня", "july июля", "august августа", "september сентября",
+        "october октября", "november ноября", "december декабря",
+    )
+    parts = value.split()
+    if len(parts) == 3:
+        for month, names in enumerate(months, 1):
+            if parts[1] in names.split():
+                try:
+                    return date(int(parts[2]), month, int(parts[0])).isoformat()
+                except ValueError:
+                    return None
+    return None

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="225" viewBox="0 0 1280 225" role="img" aria-label="From article to evidence and report">
+<title>From article to evidence and report</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6.5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#8AA0B8"/></marker><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.8" fill="#2B4059" opacity=".55"/></pattern></defs>
+<g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif">
+<rect x="0" y="0" width="1280" height="225" rx="20" fill="#0D1524"/>
+<rect width="1280" height="225" rx="20" fill="url(#dots)"/>
+<text x="30" y="38" font-size="27" font-weight="750" fill="#F2F7FF" text-anchor="start">How news becomes a traceable fact</text>
+<text x="30" y="62" font-size="15" font-weight="500" fill="#9FB3C9" text-anchor="start">Report the same event once; cross-reference related facts where useful</text>
+<rect x="1114" y="24" width="136" height="30" rx="15.0" fill="#15374A"/>
+<text x="1182.0" y="43.55" font-size="13" font-weight="700" fill="#65D8FA" text-anchor="middle">DESIGN</text>
+<rect x="30" y="90" width="284" height="104" rx="12" fill="#142137" stroke="#2B4059" stroke-width="1.4"/>
+<rect x="30" y="90" width="5" height="104" rx="2.5" fill="#93B5FF"/>
+<text x="44" y="113" font-size="13" font-weight="700" fill="#93B5FF" text-anchor="start">01 · ARTICLE</text>
+<text x="44" y="139" font-size="20" font-weight="750" fill="#F2F7FF" text-anchor="start">Language versions</text>
+<text x="44" y="162" font-size="15" font-weight="500" fill="#9FB3C9" text-anchor="start">Original titles and sources</text>
+<line x1="318" y1="142" x2="337" y2="142" stroke="#8AA0B8" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+<rect x="342" y="90" width="284" height="104" rx="12" fill="#142137" stroke="#2B4059" stroke-width="1.4"/>
+<rect x="342" y="90" width="5" height="104" rx="2.5" fill="#93B5FF"/>
+<text x="356" y="113" font-size="13" font-weight="700" fill="#93B5FF" text-anchor="start">02 · EVENT</text>
+<text x="356" y="139" font-size="20" font-weight="750" fill="#F2F7FF" text-anchor="start">One event</text>
+<text x="356" y="162" font-size="15" font-weight="500" fill="#9FB3C9" text-anchor="start">Group repeated reporting</text>
+<line x1="630" y1="142" x2="649" y2="142" stroke="#8AA0B8" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+<rect x="654" y="90" width="284" height="104" rx="12" fill="#142137" stroke="#2B4059" stroke-width="1.4"/>
+<rect x="654" y="90" width="5" height="104" rx="2.5" fill="#69E6B6"/>
+<text x="668" y="113" font-size="13" font-weight="700" fill="#69E6B6" text-anchor="start">03 · FACT</text>
+<text x="668" y="139" font-size="20" font-weight="750" fill="#F2F7FF" text-anchor="start">Claim + evidence</text>
+<text x="668" y="162" font-size="15" font-weight="500" fill="#9FB3C9" text-anchor="start">URL, paragraph, date</text>
+<line x1="942" y1="142" x2="961" y2="142" stroke="#8AA0B8" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+<rect x="966" y="90" width="284" height="104" rx="12" fill="#142137" stroke="#2B4059" stroke-width="1.4"/>
+<rect x="966" y="90" width="5" height="104" rx="2.5" fill="#93B5FF"/>
+<text x="980" y="113" font-size="13" font-weight="700" fill="#93B5FF" text-anchor="start">04 · REPORT</text>
+<text x="980" y="139" font-size="20" font-weight="750" fill="#F2F7FF" text-anchor="start">English briefing</text>
+<text x="980" y="162" font-size="15" font-weight="500" fill="#9FB3C9" text-anchor="start">Facts / analysis / actions</text>
+</g>
+</svg>

@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="UNDP Kyrgyzstan intelligence pipeline">
+<title>UNDP Kyrgyzstan intelligence pipeline</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6.5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#7C91A7"/></marker><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.8" fill="#D6E0EB" opacity=".55"/></pattern></defs>
+<g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif">
+<rect x="0" y="0" width="1280" height="720" rx="20" fill="#F6F8FC"/>
+<rect width="1280" height="720" rx="20" fill="url(#dots)"/>
+<text x="30" y="38" font-size="27" font-weight="750" fill="#14243B" text-anchor="start">UNDP Kyrgyzstan · Daily Intelligence Pipeline</text>
+<text x="30" y="62" font-size="15" font-weight="500" fill="#556A80" text-anchor="start">From public sources to traceable management intelligence  |  Historical target: 17 Dec 2026</text>
+<rect x="1114" y="24" width="136" height="30" rx="15.0" fill="#E8F5FC"/>
+<text x="1182.0" y="43.55" font-size="13" font-weight="700" fill="#087EA4" text-anchor="middle">POC · PROTOTYPE</text>
+<rect x="30" y="85" width="40" height="26" rx="13.0" fill="#E8F5FC"/>
+<text x="50.0" y="102.55" font-size="13" font-weight="700" fill="#087EA4" text-anchor="middle">01</text>
+<text x="82" y="103" font-size="18" font-weight="700" fill="#14243B" text-anchor="start">PUBLIC SOURCE WATCHLIST</text>
+<text x="1250" y="103" font-size="14" font-weight="700" fill="#087EA4" text-anchor="end">52 entries surveyed / 11 publishers with records</text>
+<rect x="30" y="119" width="284" height="99" rx="12" fill="#FFFFFF" stroke="#D6E0EB" stroke-width="1.4"/>
+<rect x="30" y="119" width="5" height="99" rx="2.5" fill="#087EA4"/>
+<text x="44" y="142" font-size="13" font-weight="700" fill="#087EA4" text-anchor="start">GOVERNMENT</text>
+<text x="44" y="168" font-size="20" font-weight="750" fill="#14243B" text-anchor="start">Government &amp; Parliament</text>
+<text x="44" y="191" font-size="15" font-weight="500" fill="#556A80" text-anchor="start">egov.kg  ·  kenesh.kg</text>
+<text x="44" y="210" font-size="15" font-weight="500" fill="#556A80" text-anchor="start">Policy and legislation</text>
+<rect x="342" y="119" width="284" height="99" rx="12" fill="#FFFFFF" stroke="#D6E0EB" stroke-width="1.4"/>
+<rect x="342" y="119" width="5" height="99" rx="2.5" fill="#087EA4"/>
+<text x="356" y="142" font-size="13" font-weight="700" fill="#087EA4" text-anchor="start">FINANCE</text>
+<text x="356" y="168" font-size="20" font-weight="750" fill="#14243B" text-anchor="start">Central Bank</text>
+<text x="356" y="191" font-size="15" font-weight="500" fill="#556A80" text-anchor="start">nbkr.kg</text>
+<text x="356" y="210" font-size="15" font-weight="500" fill="#556A80" text-anchor="start">Monetary policy and finance</text>
+<rect x="654" y="119" width="284" height="99" rx="12" fill="#FFFFFF" stroke="#D6E0EB" stroke-width="1.4"/>
+<rect x="654" y="119" width="5" height="99" rx="2.5" fill="#087EA4"/>
+<text x="668" y="142" font-size="13" font-weight="700" fill="#087EA4" text-anchor="start">MEDIA</text>
+<text x="668" y="168" font-size="20" font-weight="750" fill="#14243B" text-anchor="start">News media</text>
+<text x="668" y="191" font-size="15" font-weight="500" fill="#556A80" text-anchor="start">Kabar  ·  24.kg</text>
+<text x="668" y="210" font-size="15" font-weight="500" fill="#556A80" text-anchor="start">Local reporting and leads</text>
+<rect x="966" y="119" width="284" height="99" rx="12" fill="#FFFFFF" stroke="#D6E0EB" stroke-width="1.4"/>
+<rect x="966" y="119" width="5" height="99" rx="2.5" fill="#94620B"/>
+<text x="980" y="142" font-size="13" font-weight="700" fill="#94620B" text-anchor="start">PARTNERS</text>
+<text x="980" y="168" font-size="20" font-weight="750" fill="#14243B" text-anchor="start">Development partners</text>
+<text x="980" y="191" font-size="15" font-weight="500" fill="#556A80" text-anchor="start">UN  ·  World Bank  ·  EBRD</text>
+<text x="980" y="210" font-size="15" font-weight="500" fill="#556A80" text-anchor="start">Direct full-text coverage pending</text>
+<line x1="172.0" y1="218" x2="172.0" y2="233" stroke="#7C91A7" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="484.0" y1="218" x2="484.0" y2="233" stroke="#7C91A7" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="796.0" y1="218" x2="796.0" y2="233" stroke="#7C91A7" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="1108.0" y1="218" x2="1108.0" y2="233" stroke="#7C91A7" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="172.0" y1="233" x2="1108.0" y2="233" stroke="#7C91A7" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="640" y1="233" x2="640" y2="264" stroke="#7C91A7" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="30" y="242" width="40" height="26" rx="13.0" fill="#E5F6EF"/>
+<text x="50.0" y="259.55" font-size="13" font-weight="700" fill="#087D59" text-anchor="middle">02</text>
+<text x="82" y="260" font-size="18" font-weight="700" fill="#14243B" text-anchor="start">COLLECTION &amp; DATA PREPARATION</text>
+<text x="1250" y="260" font-size="14" font-weight="700" fill="#087D59" text-anchor="end">IMPLEMENTED · PARTIAL COVERAGE</text>
+<rect x="30" y="276" width="284" height="109" rx="12" fill="#FFFFFF" stroke="#D6E0EB" stroke-width="1.4"/>
+<rect x="30" y="276" width="5" height="109" rx="2.5" fill="#087D59"/>
+<text x="44" y="299" font-size="13" font-weight="700" fill="#087D59" text-anchor="start">DISCOVERY</text>
+<text x="44" y="325" font-size="20" font-weight="750" fill="#14243B" text-anchor="start">Find news</text>
+<text x="44" y="348" font-size="15" font-weight="500" fill="#556A80" text-anchor="start">Public API / RSS / archives</text>
+<text x="44" y="367" font-size="15" font-weight="500" fill="#556A80" text-anchor="start">Source registry and access rules</text>
+<line x1="317" y1="330" x2="337" y2="330" stroke="#7C91A7" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="342" y="276" width="284" height="109" rx="12" fill="#FFFFFF" stroke="#D6E0EB" stroke-width="1.4"/>
+<rect x="342" y="276" width="5" height="109" rx="2.5" fill="#087D59"/>
+<text x="356" y="299" font-size="13" font-weight="700" fill="#087D59" text-anchor="start">FETCH</text>
+<text x="356" y="325" font-size="20" font-weight="750" fill="#14243B" text-anchor="start">Download &amp; parse</text>
+<text x="356" y="348" font-size="15" font-weight="500" fill="#556A80" text-anchor="start">HTTPX  ·  Scrapling</text>
+<text x="356" y="367" font-size="15" font-weight="500" fill="#556A80" text-anchor="start">HTML / JSON / original evidence</text>
+<line x1="629" y1="330" x2="649" y2="330" stroke="#7C91A7" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="654" y="276" width="284" height="109" rx="12" fill="#FFFFFF" stroke="#D6E0EB" stroke-width="1.4"/>
+<rect x="654" y="276" width="5" height="109" rx="2.5" fill="#087D59"/>
+<text x="668" y="299" font-size="13" font-weight="700" fill="#087D59" text-anchor="start">VALIDATE</text>
+<text x="668" y="325" font-size="20" font-weight="750" fill="#14243B" text-anchor="start">Check content</text>
+<text x="668" y="348" font-size="15" font-weight="500" fill="#556A80" text-anchor="start">Text · language · date</text>
+<text x="668" y="367" font-size="15" font-weight="500" fill="#556A80" text-anchor="start">Duplicates / review date conflicts</text>
+<line x1="941" y1="330" x2="961" y2="330" stroke="#7C91A7" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="966" y="276" width="284" height="109" rx="12" fill="#FFFFFF" stroke="#D6E0EB" stroke-width="1.4"/>
+<rect x="966" y="276" width="5" height="109" rx="2.5" fill="#087D59"/>
+<text x="980" y="299" font-size="13" font-weight="700" fill="#087D59" text-anchor="start">EXPORT</text>
+<text x="980" y="325" font-size="20" font-weight="750" fill="#14243B" text-anchor="start">Structured package</text>
+<text x="980" y="348" font-size="15" font-weight="500" fill="#556A80" text-anchor="start">531 records · 551 language texts</text>
+<text x="980" y="367" font-size="15" font-weight="500" fill="#556A80" text-anchor="start">JSON ZIP  ·  ~1.14 MB</text>
+<rect x="30" y="401" width="1220" height="34" rx="8" fill="#E5F6EF"/>
+<text x="44" y="423" font-size="15" font-weight="600" fill="#087D59" text-anchor="start">531 package records checked  ·  2 date conflicts held for review  ·  Original responses retained locally  ·  Access restrictions respected</text>
+<line x1="1108" y1="385" x2="1108" y2="400" stroke="#087D59" stroke-width="2" stroke-linecap="round"/>
+<line x1="1108" y1="436" x2="1108" y2="448" stroke="#7C91A7" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="16" y1="448" x2="1108" y2="448" stroke="#7C91A7" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="16" y1="448" x2="16" y2="546" stroke="#7C91A7" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="16" y1="546" x2="28" y2="546" stroke="#7C91A7" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+<rect x="30" y="457" width="40" height="26" rx="13.0" fill="#EAF0FF"/>
+<text x="50.0" y="474.55" font-size="13" font-weight="700" fill="#2D58D0" text-anchor="middle">03</text>
+<text x="82" y="475" font-size="18" font-weight="700" fill="#14243B" text-anchor="start">UNDP INTERNAL AI · BRIEFING WORKFLOW</text>
+<text x="1250" y="475" font-size="14" font-weight="700" fill="#2D58D0" text-anchor="end">SKILL PREPARED · END-TO-END VALIDATION PENDING</text>
+<rect x="30" y="491" width="284" height="110" rx="12" fill="#FFFFFF" stroke="#D6E0EB" stroke-width="1.4"/>
+<rect x="30" y="491" width="5" height="110" rx="2.5" fill="#2D58D0"/>
+<text x="44" y="514" font-size="13" font-weight="700" fill="#2D58D0" text-anchor="start">INPUT</text>
+<text x="44" y="540" font-size="20" font-weight="750" fill="#14243B" text-anchor="start">ZIP + Skill</text>
+<text x="44" y="563" font-size="15" font-weight="500" fill="#556A80" text-anchor="start">Article package and writing guide</text>
+<text x="44" y="582" font-size="15" font-weight="500" fill="#556A80" text-anchor="start">Check dates and coverage</text>
+<line x1="317" y1="546" x2="337" y2="546" stroke="#7C91A7" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+<rect x="342" y="491" width="284" height="110" rx="12" fill="#FFFFFF" stroke="#D6E0EB" stroke-width="1.4"/>
+<rect x="342" y="491" width="5" height="110" rx="2.5" fill="#2D58D0"/>
+<text x="356" y="514" font-size="13" font-weight="700" fill="#2D58D0" text-anchor="start">EVENT</text>
+<text x="356" y="540" font-size="20" font-weight="750" fill="#14243B" text-anchor="start">Group events</text>
+<text x="356" y="563" font-size="15" font-weight="500" fill="#556A80" text-anchor="start">Across sources and languages</text>
+<text x="356" y="582" font-size="15" font-weight="500" fill="#556A80" text-anchor="start">Retain original reporting</text>
+<line x1="629" y1="546" x2="649" y2="546" stroke="#7C91A7" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+<rect x="654" y="491" width="284" height="110" rx="12" fill="#FFFFFF" stroke="#D6E0EB" stroke-width="1.4"/>
+<rect x="654" y="491" width="5" height="110" rx="2.5" fill="#2D58D0"/>
+<text x="668" y="514" font-size="13" font-weight="700" fill="#2D58D0" text-anchor="start">EVIDENCE</text>
+<text x="668" y="540" font-size="20" font-weight="750" fill="#14243B" text-anchor="start">Facts + evidence</text>
+<text x="668" y="563" font-size="15" font-weight="500" fill="#556A80" text-anchor="start">Original links / paragraphs / pages</text>
+<text x="668" y="582" font-size="15" font-weight="500" fill="#556A80" text-anchor="start">Select section and related facts</text>
+<line x1="941" y1="546" x2="961" y2="546" stroke="#7C91A7" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+<rect x="966" y="491" width="284" height="110" rx="12" fill="#FFFFFF" stroke="#D6E0EB" stroke-width="1.4"/>
+<rect x="966" y="491" width="5" height="110" rx="2.5" fill="#2D58D0"/>
+<text x="980" y="514" font-size="13" font-weight="700" fill="#2D58D0" text-anchor="start">OUTPUT</text>
+<text x="980" y="540" font-size="20" font-weight="750" fill="#14243B" text-anchor="start">7-section English draft</text>
+<text x="980" y="563" font-size="15" font-weight="500" fill="#556A80" text-anchor="start">Summary · policy · donors</text>
+<text x="980" y="582" font-size="15" font-weight="500" fill="#556A80" text-anchor="start">Economy · politics · implications</text>
+<line x1="1108" y1="602" x2="1108" y2="620" stroke="#7C91A7" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+<rect x="30" y="622" width="1220" height="72" rx="12" fill="#FFFFFF" stroke="#D6E0EB" stroke-width="1.4"/>
+<rect x="44" y="638" width="170" height="34" rx="17.0" fill="#FFF4DB"/>
+<text x="129.0" y="660.25" font-size="15" font-weight="700" fill="#94620B" text-anchor="middle">04 · HUMAN REVIEW</text>
+<text x="235" y="650" font-size="21" font-weight="700" fill="#14243B" text-anchor="start">Review facts, implications and recommended actions</text>
+<text x="235" y="675" font-size="15" font-weight="500" fill="#556A80" text-anchor="start">Draft only · no automatic distribution</text>
+<text x="1228" y="666" font-size="14" font-weight="700" fill="#94620B" text-anchor="end">HUMAN APPROVAL → USE</text>
+</g>
+</svg>

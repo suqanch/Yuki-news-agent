@@ -14,11 +14,19 @@
 
 吉尔吉斯斯坦 · 政府政策 · 发展合作 · 经济金融 · 政治动态
 
-[项目成果](#项目成果) · [工作流程](#工作流程) · [覆盖情况](#覆盖情况) · [日报示范](#日报示范) · [演示入口](#演示入口)
+[项目成果](#项目成果) · [工作流程](#工作流程) · [覆盖情况](#覆盖情况) · [日报示范](#日报示范) · [演示视频](#爬虫运行演示)
 
 </div>
 
 ---
+
+## 爬虫运行演示
+
+[![UNDP 爬虫采集新闻并校验结果的终端动图](assets/readme/crawler-demo-preview.gif)](assets/readme/crawler-demo.mp4)
+
+[观看完整录像（1 分 40 秒，MP4）](assets/readme/crawler-demo.mp4) · 3 个来源的真实 48 小时采集 · 41 篇确认入窗 · 9 条待核
+
+[环境安装与运行指南](undp-crawler/docs/DEMO_SETUP.zh-CN.md) · 在 `undp-crawler/` 目录执行 `./demo.sh --lang zh`，使用中文界面。
 
 ## 一分钟看懂
 
@@ -58,52 +66,25 @@
 
 ### 从新闻网站到管理层桌面
 
-```mermaid
-flowchart TD
-    subgraph S["01  ·  公开信息雷达"]
-        direction LR
-        S1["政府 / 议会 / 央行"]
-        S2["捐助方 / 联合国"]
-        S3["新闻媒体"]
-        S4["RSS / 社交渠道"]
-    end
-    subgraph C["02  ·  自动采集与数据准备  |  已实现，覆盖有缺口"]
-        direction TB
-        W["HTTPX + Scrapling<br/>下载网页、读取公开接口"]
-        P["提取文章<br/>标题 · 正文 · 语言 · 发布日期 · 链接"]
-        Q{"日期与内容检查"}
-        Z[("531 条文章 · JSON ZIP")]
-        R["待核队列<br/>冲突日期 / 内容异常"]
-        W --> P --> Q
-        Q -->|"符合当前规则"| Z
-        Q -->|"证据不足"| R
-    end
-    subgraph A["03  ·  AI 报告工作流  |  Skill 已编写，联调待验证"]
-        direction TB
-        E["筛选重要新闻<br/>合并跨语言、跨网站的同一事件"]
-        F["事实与证据库<br/>每条事实保留原文链接和段落"]
-        D["七节英文日报草稿<br/>事实 · 影响研判 · 行动建议"]
-        E -.-> F -.-> D
-    end
-    H["04  ·  管理层人工复核<br/>确认信息后才可使用，不自动分发"]
-    S --> W
-    Z -.->|"ZIP + 写作 Skill"| E
-    D -.-> H
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/architecture-zh-CN-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/architecture-zh-CN-light.svg">
+  <img alt="公开网站、数据采集、JSON 数据包、待联调 AI 工作流及人工复核" src="assets/readme/architecture-zh-CN-light.svg" width="100%">
+</picture>
 
-    classDef source fill:#E0F2FE,stroke:#0284C7,color:#0C4A6E,stroke-width:1px;
-    classDef ready fill:#DCFCE7,stroke:#16A34A,color:#14532D,stroke-width:2px;
-    classDef planned fill:#DBEAFE,stroke:#2563EB,color:#1E3A8A,stroke-width:2px,stroke-dasharray:5 3;
-    classDef review fill:#FEF3C7,stroke:#D97706,color:#78350F,stroke-width:2px;
-    class S1,S2,S3,S4 source;
-    class W,P,Q,Z ready;
-    class E,F,D planned;
-    class R,H review;
-    style S fill:#F0F9FF,stroke:#7DD3FC,color:#075985,stroke-width:1px;
-    style C fill:#F0FDF4,stroke:#86EFAC,color:#14532D,stroke-width:1px;
-    style A fill:#EFF6FF,stroke:#93C5FD,color:#1E3A8A,stroke-width:1px;
-```
+**绿色：** 采集已实现，覆盖仍有缺口 · **蓝色 / 虚线：** AI 日报联调待验证 · **橙色：** 覆盖缺口或人工复核。
 
-**🟢 实线、绿色**：已有程序及实际采集结果　 **🔵 虚线、蓝色**：计划中的智能体处理流程，尚待端到端验证　 **🟠 橙色**：人工核查
+### 代表性公开信息来源
+
+以下链接均来自本次实际历史采集包，点击即可查看代表性原文。公开网页可能发生变化或暂时无法访问。
+
+| 政府统一门户 | 议会 | 国家银行 | 新闻媒体 |
+| :---: | :---: | :---: | :---: |
+| [egov.kg](https://egov.kg/ru/ministry/agriculture/news/53854) | [kenesh.kg](https://kenesh.kg/ru/posts/19409) | [nbkr.kg](https://www.nbkr.kg/newsout.jsp?&item=30&lang=RUS&material=135592) | [Kabar](https://ru.kabar.kg/news/dlya-30-proftexuchilishh-kyrgyzstana-zakupyat-60-uchebnyx-avtomobilej/) · [24.kg](https://24.kg/en/article/kyrgyzstan-steps-up-efforts-to-curb-illegal-fundraising-in-schools) |
+| 农业融资政策 | 议会立法 | 央行官方发布 | 教育及公共事务 |
+| 12 月 17 日历史记录 | 12 月 17 日历史记录 | 12 月 17 日历史记录 | 12 月 17 日历史记录 |
+
+> 以上为实际历史采集记录对应的原文入口。当前网页展示以原网站为准。
 
 ### 两种工具，一句话说清
 
@@ -116,12 +97,11 @@ Python 把两者连起来，按日期调度不同网站；RSS（网站主动发�
 
 ## 覆盖情况
 
-```mermaid
-pie showData
-    title 531 条记录的实际构成
-    "媒体" : 506
-    "政府、议会及央行" : 25
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/coverage-zh-CN-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/coverage-zh-CN-light.svg">
+  <img alt="531 条记录的来源构成" src="assets/readme/coverage-zh-CN-light.svg" width="100%">
+</picture>
 
 | 来源类型 | 调查项 | 本次文章 | 当前状态 |
 | --- | ---: | ---: | --- |
@@ -164,22 +144,11 @@ pie showData
 | 📂 放在哪里 | 主要放在经济与金融动态，必要时政府动态引用同一事实，不重复写整篇新闻。 |
 | 💡 对 UNDP 的潜在意义 | 可作为了解农业融资政策的线索；如需进一步评估合作机会，应补充证据。不能据此宣称 UNDP 已参与项目。 |
 
-```mermaid
-flowchart LR
-    A["同一事件的多语言新闻"] --> B["统一事件记录"]
-    B --> C["可核实事实 + 原文证据"]
-    C --> D["主章节<br/>经济、政府、发展合作或政治"]
-    D --> E["摘要与 UNDP 影响研判"]
-    E --> F["人工确认"]
-    classDef input fill:#E0F2FE,stroke:#0284C7,color:#0C4A6E;
-    classDef evidence fill:#DCFCE7,stroke:#16A34A,color:#14532D,stroke-width:2px;
-    classDef output fill:#DBEAFE,stroke:#2563EB,color:#1E3A8A;
-    classDef human fill:#FEF3C7,stroke:#D97706,color:#78350F;
-    class A,B input;
-    class C evidence;
-    class D,E output;
-    class F human;
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/evidence-zh-CN-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/evidence-zh-CN-light.svg">
+  <img alt="多语言文章到事件、事实与报告" src="assets/readme/evidence-zh-CN-light.svg" width="100%">
+</picture>
 
 这是已编写的日报 Skill（智能体写作规则）所规定的处理逻辑，跨来源事件归并和章节生成效果仍需实际验证。
 
@@ -199,19 +168,11 @@ flowchart LR
 
 ## 下一步
 
-```mermaid
-flowchart LR
-    A["✓ 采集 POC<br/>已取得 531 条记录"] --> B["✓ 数据交付<br/>ZIP + 日报 Skill"]
-    B -.-> C["下一步<br/>优化爬虫与质量控制"]
-    C -.-> D["随后<br/>Agent 真实数据联调"]
-    D -.-> E["后续<br/>扩充高价值来源与定时运行"]
-    classDef done fill:#DCFCE7,stroke:#16A34A,color:#14532D,stroke-width:2px;
-    classDef next fill:#FEF3C7,stroke:#D97706,color:#78350F,stroke-width:2px;
-    classDef future fill:#E2E8F0,stroke:#64748B,color:#334155,stroke-dasharray:5 3;
-    class A,B done;
-    class C next;
-    class D,E future;
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/roadmap-zh-CN-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/roadmap-zh-CN-light.svg">
+  <img alt="项目进度与下一步" src="assets/readme/roadmap-zh-CN-light.svg" width="100%">
+</picture>
 
 **眼下先不扩大网站名单**，优先让现有爬虫更稳定：
 

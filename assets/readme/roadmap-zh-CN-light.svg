@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="255" viewBox="0 0 1280 255" role="img" aria-label="POC roadmap">
+<title>POC roadmap</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6.5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#7C91A7"/></marker><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.8" fill="#D6E0EB" opacity=".55"/></pattern></defs>
+<g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif">
+<rect x="0" y="0" width="1280" height="255" rx="20" fill="#F6F8FC"/>
+<rect width="1280" height="255" rx="20" fill="url(#dots)"/>
+<text x="30" y="38" font-size="27" font-weight="750" fill="#14243B" text-anchor="start">从可用原型到稳定的每日流程</text>
+<text x="30" y="62" font-size="15" font-weight="500" fill="#556A80" text-anchor="start">当前优先：优化现有网站采集，不扩大名单</text>
+<rect x="30" y="90" width="228" height="122" rx="12" fill="#FFFFFF" stroke="#D6E0EB" stroke-width="1.4"/>
+<rect x="42" y="104" width="111" height="26" rx="13.0" fill="#E5F6EF"/>
+<text x="97.5" y="121.55" font-size="13" font-weight="700" fill="#087D59" text-anchor="middle">✓ 已完成</text>
+<text x="42" y="160" font-size="19" font-weight="700" fill="#14243B" text-anchor="start">新闻采集</text>
+<text x="42" y="187" font-size="15" font-weight="500" fill="#556A80" text-anchor="start">531 条语料记录</text>
+<line x1="259" y1="151" x2="271" y2="151" stroke="#7C91A7" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="277" y="90" width="228" height="122" rx="12" fill="#FFFFFF" stroke="#D6E0EB" stroke-width="1.4"/>
+<rect x="289" y="104" width="111" height="26" rx="13.0" fill="#E5F6EF"/>
+<text x="344.5" y="121.55" font-size="13" font-weight="700" fill="#087D59" text-anchor="middle">✓ 已完成</text>
+<text x="289" y="160" font-size="19" font-weight="700" fill="#14243B" text-anchor="start">数据交付</text>
+<text x="289" y="187" font-size="15" font-weight="500" fill="#556A80" text-anchor="start">ZIP + 日报 Skill</text>
+<line x1="506" y1="151" x2="518" y2="151" stroke="#7C91A7" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+<rect x="524" y="90" width="228" height="122" rx="12" fill="#FFFFFF" stroke="#D6E0EB" stroke-width="1.4"/>
+<rect x="536" y="104" width="111" height="26" rx="13.0" fill="#FFF4DB"/>
+<text x="591.5" y="121.55" font-size="13" font-weight="700" fill="#94620B" text-anchor="middle">当前优先</text>
+<text x="536" y="160" font-size="19" font-weight="700" fill="#14243B" text-anchor="start">爬虫优化</text>
+<text x="536" y="187" font-size="15" font-weight="500" fill="#556A80" text-anchor="start">稳定性 / 文本质量</text>
+<line x1="753" y1="151" x2="765" y2="151" stroke="#7C91A7" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+<rect x="771" y="90" width="228" height="122" rx="12" fill="#FFFFFF" stroke="#D6E0EB" stroke-width="1.4" stroke-dasharray="5 3"/>
+<rect x="783" y="104" width="111" height="26" rx="13.0" fill="#EEF2F6"/>
+<text x="838.5" y="121.55" font-size="13" font-weight="700" fill="#63768A" text-anchor="middle">随后验证</text>
+<text x="783" y="160" font-size="19" font-weight="700" fill="#14243B" text-anchor="start">内部 Agent</text>
+<text x="783" y="187" font-size="15" font-weight="500" fill="#556A80" text-anchor="start">真实数据生成日报</text>
+<line x1="1000" y1="151" x2="1012" y2="151" stroke="#7C91A7" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+<rect x="1018" y="90" width="228" height="122" rx="12" fill="#FFFFFF" stroke="#D6E0EB" stroke-width="1.4" stroke-dasharray="5 3"/>
+<rect x="1030" y="104" width="111" height="26" rx="13.0" fill="#EEF2F6"/>
+<text x="1085.5" y="121.55" font-size="13" font-weight="700" fill="#63768A" text-anchor="middle">后续</text>
+<text x="1030" y="160" font-size="19" font-weight="700" fill="#14243B" text-anchor="start">持续运行</text>
+<text x="1030" y="187" font-size="15" font-weight="500" fill="#556A80" text-anchor="start">高价值来源与定时</text>
+</g>
+</svg>

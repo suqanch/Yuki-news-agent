@@ -1,5 +1,6 @@
 """按来源编排全名单回采，并以实际结果生成覆盖清单。"""
 from collections import Counter
+from collections.abc import Callable
 from datetime import date
 import json
 from pathlib import Path
@@ -122,28 +123,43 @@ def finalize(folder: Path, survey: dict, extra_results: dict | None = None) -> l
     return coverage
 
 
-def run(target: date, folder: Path, survey_file: Path, source_id=None, tier=None, failed=False, replay=False):
+def runnable_sources() -> list[dict]:
+    """返回已有采集器的来源，排除仅调查的登记项。"""
+    return [source for source in sorted(sources(), key=lambda item: item["tier"])
+            if source["tier"] == 1 or source["source_id"] in ADAPTERS]
+
+
+def run(target: date, folder: Path, survey_file: Path, source_id=None, tier=None, failed=False, replay=False,
+        *, source_ids: set[str] | None = None,
+        on_source: Callable[[str, dict | None], None] | None = None, legacy_access=None):
     survey=read_json(survey_file,{})
     previous={r["source_id"]:r for r in read_json(folder/"source_coverage.json",[])}
     folder.mkdir(parents=True,exist_ok=True)
-    for source in sorted(sources(),key=lambda s:s["tier"]):
+    for source in runnable_sources():
         sid=source["source_id"]
         if (source_id and sid!=source_id) or (tier and source["tier"]!=tier):
             continue
+        if source_ids is not None and sid not in source_ids:
+            continue
         if failed and previous.get(sid,{}).get("status") not in ("partial","unreachable","parse_failed","date_unverified"):
             continue
-        if source["tier"]==1:
-            if not replay:
-                run_crawler(target,sid,output_dir=folder)
+        if source["tier"] == 1 and replay:
             continue
-        if sid in ADAPTERS:
-            domains=source["allowed_hosts"]+(["en.kabar.kg"] if sid=="kabar" else [])
-            try:
+        if on_source:
+            on_source(sid,None)
+        try:
+            if source["tier"] == 1:
+                report = run_crawler(target,sid,output_dir=folder,access=legacy_access)[sid]
+            else:
+                domains=source["allowed_hosts"]+(["en.kabar.kg"] if sid=="kabar" else [])
                 with SurveyAccess(domains) as access:
                     report=harvest(access,source,target,folder,survey.get(sid,{}).get("entries",[]),replay=replay)
-            except Exception as error:
-                report=dict(status="parse_failed",records=0,reviews=[],failures=[str(error)[:250]],
-                            limitations=["Source attempt stopped before normal reporting"])
+        except Exception as error:
+            report=dict(status="parse_failed",records=0,reviews=[],failures=[str(error)[:250]],
+                        limitations=["Source attempt stopped before normal reporting"])
+        if "status" in report:
             write_json(folder/"results"/f"{sid}.json",report)
-            print(sid,report["status"],report["records"],flush=True)
+            print(sid,report,flush=True)
+        if on_source:
+            on_source(sid,report)
     return finalize(folder,safe_evidence(survey))

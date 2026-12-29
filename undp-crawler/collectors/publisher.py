@@ -1,6 +1,5 @@
 """读取已实测的归档、订阅和站点地图，并向发布者核对日期与正文。"""
 from collections import deque
-from datetime import timedelta
 from hashlib import sha256
 from pathlib import Path
 import json
@@ -13,7 +12,7 @@ from scrapling import Selector
 
 from discovery.survey import local_day
 from discovery.routes import feed_candidates
-from processing.dates import normalize_published_at, now
+from processing.dates import listing_day, normalize_published_at, now
 from processing.text import clean_html, extract_links
 from storage.files import atomic_write, calculate_sha256, read_json, write_json
 
@@ -120,7 +119,6 @@ def record_raw(folder, sid, response, label, ext):
 def harvest(access, source: dict, target, folder, entries: list[dict], *, replay=False, reuse=False):
     sid = source["source_id"]
     limits, archive, candidates, failures, reviews = [], [], {}, [], []
-    mark = target.strftime("/%Y/%m/%d/")
 
     def fetch(url, label, ext):
         if QUERY_SECRETS.search(url):
@@ -222,22 +220,31 @@ def harvest(access, source: dict, target, folder, entries: list[dict], *, replay
                         add(link,"sitemap timestamp candidate",source_raw)
             limits.append("Sitemap lastmod is a candidate filter and can miss changed or unindexed articles")
         if sid in ("unct","undp"):
-            # 国别专页链接先核对详情，覆盖范围仅限显式国别栏目。
-            for page in entries:
+            # 历史回放保留当时的入口。实时演示直接读取现有登记的国别栏目。
+            listings = entries or [{"url": url} for url in source["urls"]]
+            for page in listings:
                 url=page["url"]
-                if page["access_status"]!="reachable" or ("unct"==sid and not any(x in url for x in ("/stories","/press-releases"))):
+                if page.get("access_status", "reachable") != "reachable":
+                    continue
+                if sid == "unct" and not any(x in url for x in ("/stories","/press-releases")):
+                    continue
+                if sid == "undp" and not entries and urlsplit(url).path.rstrip("/") != "/kyrgyzstan":
                     continue
                 response,raw=fetch(url,f"listing-{len(archive)}","html")
                 doc=Selector(response.text)
                 if sid=="unct":
-                    # 列表第一屏的显式日期用于排除旧稿，记录分页条件尚待核验。
                     for card in doc.css(".views-row"):
                         href=card.css("article a::attr(href)").get()
-                        text=str(card.get_all_text(strip=True))
-                        if href and str(target.day) in text and str(target.year) in text and re.search("december|декабр|декабрь",text,re.I):
+                        node=card.css(".text-gray-500.text-xs,time")
+                        if not node:
+                            continue
+                        stamp = node[0].attrib.get("datetime") or node[0].get_all_text(separator=" ",strip=True)
+                        if href and listing_day(str(stamp)) == target.isoformat():
                             add(urljoin(url,href),"UNCT country archive",raw)
                 else:
-                    for link in page.get("related_links",[]):
+                    links = page.get("related_links",[]) if replay else doc.css("a::attr(href)").getall()
+                    for href in links:
+                        link = urljoin(url,href)
                         if re.search(r"/kyrgyzstan/(news|press-releases|stories)/[^/]+",link):
                             add(link,"UNDP country landing page",raw)
             limits.append("Country landing/listing only, independent date coverage unverified")

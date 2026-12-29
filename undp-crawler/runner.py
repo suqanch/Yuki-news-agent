@@ -1,6 +1,6 @@
 """来源调度、故障隔离和运行统计。"""
 
-from contextlib import closing
+from contextlib import closing, nullcontext
 from datetime import date
 from pathlib import Path
 
@@ -18,14 +18,14 @@ from storage.reports import write_reports
 
 def run_crawler(
     target_date: date, source_id: str | None = None, output_root: Path = Path("data"),
-    *, output_dir: Path | None = None
+    *, output_dir: Path | None = None, access: Access | None = None
 ) -> dict[str, dict]:
     """每次调用新建客户端，每个来源新建独立上下文。"""
     output_dir = output_dir or output_root / target_date.isoformat()
     results = {}
-    with closing(Access()) as access:
+    with (closing(Access()) if access is None else nullcontext(access)) as client:
         for source in [source_id] if source_id else URLS:
-            ctx = CollectionContext(source, target_date, output_dir, access)
+            ctx = CollectionContext(source, target_date, output_dir, client)
             results[source] = run_source(ctx)
     return results
 

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="260" viewBox="0 0 1280 260" role="img" aria-label="Historical source coverage">
+<title>Historical source coverage</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6.5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#8AA0B8"/></marker><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.8" fill="#2B4059" opacity=".55"/></pattern></defs>
+<g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif">
+<rect x="0" y="0" width="1280" height="260" rx="20" fill="#0D1524"/>
+<rect width="1280" height="260" rx="20" fill="url(#dots)"/>
+<text x="30" y="38" font-size="27" font-weight="750" fill="#F2F7FF" text-anchor="start">531 条文章的来源构成</text>
+<text x="30" y="62" font-size="15" font-weight="500" fill="#9FB3C9" text-anchor="start">历史目标日：2026-12-17 · 记录数不等于独立事件数</text>
+<rect x="30" y="87" width="1220" height="44" rx="14" fill="#253349"/>
+<rect x="30" y="87" width="1162.5612052730696" height="44" rx="14" fill="#65D8FA"/>
+<rect x="1182.5612052730696" y="87" width="10" height="44" rx="0" fill="#65D8FA"/>
+<rect x="1192.5612052730696" y="87" width="57.43879472693038" height="44" rx="11" fill="#69E6B6"/>
+<text x="47" y="116" font-size="23" font-weight="750" fill="#0D1524" text-anchor="start">506 · 95.3%</text>
+<line x1="1221.5612052730696" y1="132" x2="1221.5612052730696" y2="151" stroke="#69E6B6" stroke-width="1.6" stroke-linecap="round"/>
+<text x="1250" y="173" font-size="21" font-weight="750" fill="#69E6B6" text-anchor="end">25 · 4.7%</text>
+<text x="31" y="166" font-size="18" font-weight="700" fill="#65D8FA" text-anchor="start">新闻媒体 / MEDIA</text>
+<text x="31" y="191" font-size="16" font-weight="500" fill="#9FB3C9" text-anchor="start">5 家媒体取得记录</text>
+<text x="1250" y="198" font-size="16" font-weight="700" fill="#69E6B6" text-anchor="end">政府、议会、央行 / GOVERNMENT</text>
+<rect x="30" y="217" width="1220" height="27" rx="7" fill="#3C3021"/>
+<text x="43" y="236" font-size="14" font-weight="650" fill="#FBCB75" text-anchor="start">发展伙伴官网：目标日直接全文 0 条；覆盖尚未核验</text>
+</g>
+</svg>

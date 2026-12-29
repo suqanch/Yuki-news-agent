@@ -96,6 +96,8 @@ class Access:
                         self.blocked.add(host)
                         raise ValueError("429 Retry-After " + delay)
                     self.last[host] += int(delay)
+                    if attempt == tries - 1:
+                        self.blocked.add(host)
                 elif response.status_code < 500:
                     return response
                 response.raise_for_status()
