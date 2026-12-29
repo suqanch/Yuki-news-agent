@@ -90,15 +90,18 @@ def collect(ctx: CollectionContext) -> None:
         response = ctx.access.get(url)
         raw_file = save_raw_response(ctx, response, "list" + str(page_number))
         doc = Selector(response.text)
-        links = doc.css(".section-item__title::attr(href)").getall()
-        dates = [
-            doc.css(".section-item__date_" + key + "::text").getall()
-            for key in ["day", "month", "year"]
-        ]
-        if not links or any(len(col) != len(links) for col in dates):
-            raise ValueError("invalid cabinet list")
         page = []
-        for link, day_text, month_text, year_text in zip(links, *dates):
+        cards = doc.css(".section-item")
+        if not cards:
+            raise ValueError("invalid cabinet list")
+        for card in cards:
+            link = card.css(".section-item__title::attr(href)").get()
+            if not link:
+                raise ValueError("news card missing link")
+            day_text, month_text, year_text = [
+                card.css(f".section-item__date_{field}::text").get() or ""
+                for field in ("day", "month", "year")
+            ]
             article_id = re.search("/post/s/([0-9]+)", link)[1]
             if article_id in visited:
                 raise ValueError("repeated page entry")

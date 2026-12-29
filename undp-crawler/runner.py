@@ -17,10 +17,11 @@ from storage.reports import write_reports
 
 
 def run_crawler(
-    target_date: date, source_id: str | None = None, output_root: Path = Path("data")
+    target_date: date, source_id: str | None = None, output_root: Path = Path("data"),
+    *, output_dir: Path | None = None
 ) -> dict[str, dict]:
     """每次调用新建客户端，每个来源新建独立上下文。"""
-    output_dir = output_root / target_date.isoformat()
+    output_dir = output_dir or output_root / target_date.isoformat()
     results = {}
     with closing(Access()) as access:
         for source in [source_id] if source_id else URLS:

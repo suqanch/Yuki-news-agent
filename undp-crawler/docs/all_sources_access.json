@@ -1,0 +1,4130 @@
+{
+  "economy": {
+    "source_id": "economy",
+    "entries": [
+      {
+        "url": "https://egov.kg/ru/ministry/economy/news",
+        "access_status": "unreachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:40:10.474354+06:00",
+        "limitations": [
+          "robots returned HTML"
+        ]
+      },
+      {
+        "url": "https://mineconom.gov.kg/",
+        "access_status": "unreachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:40:20.441638+06:00",
+        "limitations": [
+          "_ssl.c:983: The handshake operation timed out"
+        ]
+      },
+      {
+        "url": "https://egov.kg/en/ministry/economy",
+        "access_status": "unreachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:40:44.448786+06:00",
+        "limitations": [
+          "robots returned HTML"
+        ]
+      }
+    ],
+    "robots": {
+      "https://egov.kg": 200
+    },
+    "verified_existing_route": {
+      "url": "https://egov.kg/api/v1/news/search?ministry=economy",
+      "status": 200,
+      "total_pages": 130,
+      "samples": [
+        [
+          54036,
+          "2026-12-22T13:46:49.312",
+          [
+            "contentKg",
+            "contentRu",
+            "contentEn"
+          ]
+        ],
+        [
+          54032,
+          "2026-12-22T13:01:42.981",
+          [
+            "contentKg",
+            "contentRu",
+            "contentEn"
+          ]
+        ],
+        [
+          53977,
+          "2026-12-21T12:47:37.702",
+          [
+            "contentKg",
+            "contentRu",
+            "contentEn"
+          ]
+        ],
+        [
+          53908,
+          "2026-12-18T17:36:59.635",
+          [
+            "contentKg",
+            "contentRu",
+            "contentEn"
+          ]
+        ],
+        [
+          53902,
+          "2026-12-18T00:00:00",
+          [
+            "contentKg",
+            "contentRu",
+            "contentEn"
+          ]
+        ],
+        [
+          53838,
+          "2026-12-17T20:06:28.335",
+          [
+            "contentKg",
+            "contentRu",
+            "contentEn"
+          ]
+        ],
+        [
+          53823,
+          "2026-12-17T17:29:26.798",
+          [
+            "contentKg",
+            "contentRu",
+            "contentEn"
+          ]
+        ],
+        [
+          53781,
+          "2026-12-17T10:55:06.224",
+          [
+            "contentKg",
+            "contentRu",
+            "contentEn"
+          ]
+        ]
+      ]
+    }
+  },
+  "finance": {
+    "source_id": "finance",
+    "entries": [
+      {
+        "url": "https://egov.kg/ru/ministry/finance/news",
+        "access_status": "unreachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:40:10.474383+06:00",
+        "limitations": [
+          "robots returned HTML"
+        ]
+      },
+      {
+        "url": "https://minfin.kg/",
+        "access_status": "unreachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:40:21.107212+06:00",
+        "limitations": [
+          "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)"
+        ]
+      }
+    ],
+    "robots": {
+      "https://egov.kg": 200
+    },
+    "verified_existing_route": {
+      "url": "https://egov.kg/api/v1/news/search?ministry=finance",
+      "status": 200,
+      "total_pages": 27,
+      "samples": [
+        [
+          54052,
+          "2026-12-22T20:23:12.127",
+          [
+            "contentKg",
+            "contentRu",
+            "contentEn"
+          ]
+        ],
+        [
+          53870,
+          "2026-12-18T12:39:30.502",
+          [
+            "contentKg",
+            "contentRu",
+            "contentEn"
+          ]
+        ],
+        [
+          53807,
+          "2026-12-17T14:07:32.712",
+          [
+            "contentKg",
+            "contentRu",
+            "contentEn"
+          ]
+        ],
+        [
+          53623,
+          "2026-12-11T16:42:10.421",
+          [
+            "contentKg",
+            "contentRu",
+            "contentEn"
+          ]
+        ],
+        [
+          53601,
+          "2026-12-11T11:42:04.751",
+          [
+            "contentKg",
+            "contentRu",
+            "contentEn"
+          ]
+        ],
+        [
+          53553,
+          "2026-12-10T16:57:57.199",
+          [
+            "contentKg",
+            "contentRu",
+            "contentEn"
+          ]
+        ],
+        [
+          53531,
+          "2026-12-10T12:31:32.63",
+          [
+            "contentKg",
+            "contentRu",
+            "contentEn"
+          ]
+        ],
+        [
+          53511,
+          "2026-12-09T20:14:35.37",
+          [
+            "contentKg",
+            "contentRu",
+            "contentEn"
+          ]
+        ]
+      ]
+    }
+  },
+  "digital": {
+    "source_id": "digital",
+    "entries": [
+      {
+        "url": "https://egov.kg/ru/ministry/digital/news",
+        "access_status": "unreachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:40:10.473977+06:00",
+        "limitations": [
+          "robots returned HTML"
+        ]
+      },
+      {
+        "url": "https://digital.gov.kg/",
+        "access_status": "unreachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:40:17.640818+06:00",
+        "limitations": [
+          "robots HTTP 502"
+        ]
+      },
+      {
+        "url": "https://digital.gov.kg/novosti/",
+        "access_status": "unreachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:40:22.130245+06:00",
+        "limitations": [
+          "robots HTTP 502"
+        ]
+      }
+    ],
+    "robots": {
+      "https://egov.kg": 200,
+      "https://digital.gov.kg": 502
+    },
+    "verified_existing_route": {
+      "url": "https://egov.kg/api/v1/news/search?ministry=digital",
+      "status": 200,
+      "total_pages": 5,
+      "samples": [
+        [
+          54066,
+          "2026-12-23T14:10:55.164",
+          [
+            "contentKg",
+            "contentRu",
+            "contentEn"
+          ]
+        ],
+        [
+          54028,
+          "2026-12-22T11:51:38.767",
+          [
+            "contentKg",
+            "contentRu",
+            "contentEn"
+          ]
+        ],
+        [
+          53847,
+          "2026-12-18T10:49:22.354",
+          [
+            "contentKg",
+            "contentRu",
+            "contentEn"
+          ]
+        ],
+        [
+          53537,
+          "2026-12-10T15:02:22.476",
+          [
+            "contentKg",
+            "contentRu",
+            "contentEn"
+          ]
+        ],
+        [
+          53394,
+          "2026-12-07T09:18:00",
+          [
+            "contentKg",
+            "contentRu",
+            "contentEn"
+          ]
+        ],
+        [
+          52898,
+          "2026-11-24T11:37:19.776",
+          [
+            "contentKg",
+            "contentRu",
+            "contentEn"
+          ]
+        ],
+        [
+          52708,
+          "2026-11-19T13:54:07.498",
+          [
+            "contentKg",
+            "contentRu",
+            "contentEn"
+          ]
+        ],
+        [
+          52598,
+          "2026-11-02T15:29:00",
+          [
+            "contentKg",
+            "contentRu",
+            "contentEn"
+          ]
+        ]
+      ]
+    }
+  },
+  "agriculture": {
+    "source_id": "agriculture",
+    "entries": [
+      {
+        "url": "https://egov.kg/ru/ministry/agriculture/news",
+        "access_status": "unreachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:40:10.474322+06:00",
+        "limitations": [
+          "robots returned HTML"
+        ]
+      },
+      {
+        "url": "https://agro.gov.kg/",
+        "access_status": "unreachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:40:18.833944+06:00",
+        "limitations": [
+          "robots returned HTML"
+        ]
+      }
+    ],
+    "robots": {
+      "https://egov.kg": 200,
+      "https://agro.gov.kg": 200
+    },
+    "verified_existing_route": {
+      "url": "https://egov.kg/api/v1/news/search?ministry=agriculture",
+      "status": 200,
+      "total_pages": 254,
+      "samples": [
+        [
+          54064,
+          "2026-12-23T13:35:10.047",
+          [
+            "contentKg",
+            "contentRu",
+            "contentEn"
+          ]
+        ],
+        [
+          54060,
+          "2026-12-23T11:29:07.327",
+          [
+            "contentKg",
+            "contentRu",
+            "contentEn"
+          ]
+        ],
+        [
+          54048,
+          "2026-12-22T16:47:42.204",
+          [
+            "contentKg",
+            "contentRu",
+            "contentEn"
+          ]
+        ],
+        [
+          54045,
+          "2026-12-22T16:01:45.653",
+          [
+            "contentKg",
+            "contentRu",
+            "contentEn"
+          ]
+        ],
+        [
+          54046,
+          "2026-12-22T14:06:00",
+          [
+            "contentKg",
+            "contentRu",
+            "contentEn"
+          ]
+        ],
+        [
+          54047,
+          "2026-12-22T11:07:00",
+          [
+            "contentKg",
+            "contentRu",
+            "contentEn"
+          ]
+        ],
+        [
+          54025,
+          "2026-12-21T14:30:00",
+          [
+            "contentKg",
+            "contentRu",
+            "contentEn"
+          ]
+        ],
+        [
+          54024,
+          "2026-12-21T13:00:00",
+          [
+            "contentKg",
+            "contentRu",
+            "contentEn"
+          ]
+        ]
+      ]
+    }
+  },
+  "president": {
+    "source_id": "president",
+    "entries": [
+      {
+        "url": "https://president.kg/ru/sobytiya",
+        "access_status": "restricted",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:41:44.175568+06:00",
+        "limitations": [
+          "robots disallow"
+        ]
+      },
+      {
+        "url": "https://president.kg/",
+        "access_status": "restricted",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:41:45.238788+06:00",
+        "limitations": [
+          "robots disallow"
+        ]
+      }
+    ],
+    "robots": {
+      "https://president.kg": 200
+    }
+  },
+  "adb": {
+    "source_id": "adb",
+    "entries": [
+      {
+        "url": "https://www.adb.org/where-we-work/kyrgyz-republic",
+        "access_status": "unreachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:41:45.252607+06:00",
+        "limitations": [
+          "robots HTTP 403"
+        ]
+      }
+    ],
+    "robots": {
+      "https://www.adb.org": 403
+    }
+  },
+  "world_bank": {
+    "source_id": "world_bank",
+    "entries": [
+      {
+        "url": "https://www.worldbank.org/ext/en/country/kyrgyzrepublic",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:41:45.500813+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.worldbank.org/ext/en/country/kyrgyzrepublic",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 61149,
+        "html_links": 33,
+        "rss": [],
+        "sitemap": [
+          "https://www.worldbank.org/sitemap.xml"
+        ],
+        "related_links": [
+          "https://www.worldbank.org/en/news/feature/2026/10/02/preschools-let-mothers-work-and-children-learn-in-the-kyrgyz-republic",
+          "https://www.worldbank.org/en/news/feature/2026/01/28/maksats-dumplings-small-business-creating-big-opportunity-in-the-kyrgyz-republic",
+          "https://www.worldbank.org/en/news/feature/2024/12/12/milking-success-how-dairy-farming-is-improving-lives-in-the-kyrgyz-republic",
+          "https://www.worldbank.org/en/news/all?count_exact=Kyrgyz%20Republic&lang_exact=English&displayconttype_exact=Press%20Release",
+          "https://www.worldbank.org/en/news/all?count_exact=Kyrgyz%20Republic&lang_exact=English&displayconttype_exact=Feature%20Story",
+          "https://www.ifc.org/en/stories/2024/kyrgyz-republic-female-entrepreneurs-grow-their-future",
+          "https://www.worldbank.org/en/news/immersive-story/2024/09/26/building-a-water-secure-future-in-central-asia",
+          "https://www.worldbank.org/en/news/feature/2024/03/05/empowering-women-with-skills-for-life-in-the-kyrgyz-republic-nurgul-opens-a-sewing-school"
+        ]
+      },
+      {
+        "url": "https://www.worldbank.org/en/news/all?count_exact=Kyrgyz%20Republic&lang_exact=English&displayconttype_exact=Press%20Release",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:46:40.982992+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.worldbank.org/en/news/all?count_exact=Kyrgyz%20Republic&lang_exact=English&displayconttype_exact=Press%20Release",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 4920,
+        "html_links": 3,
+        "rss": [],
+        "sitemap": [
+          "https://www.worldbank.org/sitemap.xml"
+        ],
+        "related_links": [
+          "https://www.worldbank.org/ext/en/news",
+          "https://www.worldbank.org/en/news/all"
+        ]
+      }
+    ],
+    "robots": {
+      "https://www.worldbank.org": 200
+    }
+  },
+  "parliament": {
+    "source_id": "parliament",
+    "entries": [
+      {
+        "url": "https://kenesh.kg/ru/posts/news",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:41:44.175757+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://kenesh.kg/ru/posts/news",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 6629,
+        "html_links": 8,
+        "rss": [],
+        "sitemap": [
+          "https://kenesh.kg/sitemap.xml"
+        ],
+        "related_links": [
+          "https://kenesh.kg/kg/posts/news",
+          "https://kenesh.kg/ru/posts/news"
+        ]
+      },
+      {
+        "url": "https://kenesh.kg/",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:41:45.722123+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://kenesh.kg/",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 6629,
+        "html_links": 8,
+        "rss": [],
+        "sitemap": [
+          "https://kenesh.kg/sitemap.xml"
+        ],
+        "related_links": [
+          "https://kenesh.kg/kg/posts/news",
+          "https://kenesh.kg/ru/posts/news"
+        ]
+      },
+      {
+        "url": "https://kenesh.kg/ru/posts",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:41:46.917799+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://kenesh.kg/ru/posts",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 6629,
+        "html_links": 8,
+        "rss": [],
+        "sitemap": [
+          "https://kenesh.kg/sitemap.xml"
+        ],
+        "related_links": [
+          "https://kenesh.kg/kg/posts/news",
+          "https://kenesh.kg/ru/posts/news"
+        ]
+      },
+      {
+        "url": "https://kenesh.kg/api/posts?sortBy=publishDate&sortDirection=desc&page=0&limit=9&category=1&lang=ru",
+        "access_status": "reachable",
+        "collection_method": "httpx_json",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:46:42.328730+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://kenesh.kg/api/posts?sortBy=publishDate&sortDirection=desc&page=0&limit=9&category=1&lang=ru",
+        "content_type": "application/json",
+        "bytes": 10579
+      }
+    ],
+    "robots": {
+      "https://kenesh.kg": 200
+    }
+  },
+  "ebrd": {
+    "source_id": "ebrd",
+    "entries": [
+      {
+        "url": "https://www.ebrd.com/home/what-we-do/where-we-invest/kyrgyz-republic.html",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:41:46.839767+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.ebrd.com/home/what-we-do/where-we-invest/kyrgyz-republic.html",
+        "content_type": "text/html;charset=utf-8",
+        "bytes": 173923,
+        "html_links": 108,
+        "rss": [],
+        "sitemap": [
+          "https://www.ebrd.com/sitemap.xml"
+        ],
+        "related_links": [
+          "https://www.ebrd.com/home/news-and-events/news/events/ebrd-annual-meeting-and-business-forum.html",
+          "https://www.ebrd.com/home/news-and-events/news.html",
+          "https://www.ebrd.com/home/news-and-events/news/2026/central-asia-and-mongolia-growth-to-remain-robust.html",
+          "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-and-gcf-launch-climate-resilience-programme-for-water-syste.html",
+          "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-organises--64-million-financing-package-for-bishkek-utiliti.html"
+        ]
+      }
+    ],
+    "robots": {
+      "https://www.ebrd.com": 200
+    }
+  },
+  "gcf": {
+    "source_id": "gcf",
+    "entries": [
+      {
+        "url": "https://www.greenclimate.fund/countries/kyrgyzstan",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:41:48.190051+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.greenclimate.fund/countries/kyrgyzstan",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 314544,
+        "html_links": 136,
+        "rss": [],
+        "sitemap": [],
+        "related_links": []
+      }
+    ],
+    "robots": {
+      "https://www.greenclimate.fund": 200
+    }
+  },
+  "ifad": {
+    "source_id": "ifad",
+    "entries": [
+      {
+        "url": "https://www.ifad.org/en/w/countries/kyrgyzstan",
+        "access_status": "restricted",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:41:49.551095+06:00",
+        "limitations": [],
+        "status": 403,
+        "final_url": "https://www.ifad.org/en/w/countries/kyrgyzstan",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 13648
+      }
+    ],
+    "robots": {
+      "https://www.ifad.org": 200
+    }
+  },
+  "unct": {
+    "source_id": "unct",
+    "entries": [
+      {
+        "url": "https://kyrgyzstan.un.org/en",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:41:51.044389+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://kyrgyzstan.un.org/en",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 190447,
+        "html_links": 81,
+        "rss": [],
+        "sitemap": [],
+        "related_links": [
+          "https://kyrgyzstan.un.org/en/stories",
+          "https://kyrgyzstan.un.org/en/press-centre/press-releases"
+        ]
+      },
+      {
+        "url": "https://kyrgyzstan.un.org/ru",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:41:52.394618+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://kyrgyzstan.un.org/ru",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 270374,
+        "html_links": 81,
+        "rss": [],
+        "sitemap": [],
+        "related_links": [
+          "https://kyrgyzstan.un.org/ru/stories",
+          "https://kyrgyzstan.un.org/ru/press-centre/press-releases"
+        ]
+      },
+      {
+        "url": "https://kyrgyzstan.un.org/en/stories",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:41:56.247642+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://kyrgyzstan.un.org/en/stories",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 68662,
+        "html_links": 49,
+        "rss": [],
+        "sitemap": [],
+        "related_links": [
+          "https://kyrgyzstan.un.org/en/stories",
+          "https://kyrgyzstan.un.org/ky/stories",
+          "https://kyrgyzstan.un.org/ru/stories",
+          "https://kyrgyzstan.un.org/en/press-centre/press-releases",
+          "https://kyrgyzstan.un.org/en/stories?sort_order=ASC&sort_by=created",
+          "https://kyrgyzstan.un.org/en/stories?page=1"
+        ]
+      },
+      {
+        "url": "https://kyrgyzstan.un.org/ru/stories",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:41:58.064854+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://kyrgyzstan.un.org/ru/stories",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 83824,
+        "html_links": 49,
+        "rss": [],
+        "sitemap": [],
+        "related_links": [
+          "https://kyrgyzstan.un.org/en/stories",
+          "https://kyrgyzstan.un.org/ky/stories",
+          "https://kyrgyzstan.un.org/ru/stories",
+          "https://kyrgyzstan.un.org/ru/press-centre/press-releases",
+          "https://kyrgyzstan.un.org/ru/stories?sort_order=ASC&sort_by=created",
+          "https://kyrgyzstan.un.org/ru/stories?page=1"
+        ]
+      },
+      {
+        "url": "https://kyrgyzstan.un.org/en/press-centre/press-releases",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:46:39.788331+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://kyrgyzstan.un.org/en/press-centre/press-releases",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 63517,
+        "html_links": 48,
+        "rss": [],
+        "sitemap": [],
+        "related_links": [
+          "https://kyrgyzstan.un.org/en/press-centre/press-releases",
+          "https://kyrgyzstan.un.org/ky/press-centre/press-releases",
+          "https://kyrgyzstan.un.org/ru/press-centre/press-releases",
+          "https://kyrgyzstan.un.org/en/stories",
+          "https://kyrgyzstan.un.org/en/press-centre/press-releases?sort_order=ASC&sort_by=created",
+          "https://kyrgyzstan.un.org/en/press-centre/press-releases?page=1"
+        ]
+      },
+      {
+        "url": "https://kyrgyzstan.un.org/ru/press-centre/press-releases",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:46:42.856347+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://kyrgyzstan.un.org/ru/press-centre/press-releases",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 73764,
+        "html_links": 48,
+        "rss": [],
+        "sitemap": [],
+        "related_links": [
+          "https://kyrgyzstan.un.org/en/press-centre/press-releases",
+          "https://kyrgyzstan.un.org/ky/press-centre/press-releases",
+          "https://kyrgyzstan.un.org/ru/press-centre/press-releases",
+          "https://kyrgyzstan.un.org/ru/stories",
+          "https://kyrgyzstan.un.org/ru/press-centre/press-releases?sort_order=ASC&sort_by=created",
+          "https://kyrgyzstan.un.org/ru/press-centre/press-releases?page=1"
+        ]
+      }
+    ],
+    "robots": {
+      "https://kyrgyzstan.un.org": 200
+    }
+  },
+  "nbkr": {
+    "source_id": "nbkr",
+    "entries": [
+      {
+        "url": "https://www.nbkr.kg/all_news.jsp?lang=RUS&news_type=news-main",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:41:44.174646+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.nbkr.kg/all_news.jsp?lang=RUS&news_type=news-main",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 1005105,
+        "html_links": 431,
+        "rss": [],
+        "sitemap": [],
+        "related_links": [
+          "https://t.me/s/NBKR_news"
+        ]
+      },
+      {
+        "url": "https://www.nbkr.kg/index.jsp?lang=RUS",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:41:46.977765+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.nbkr.kg/index.jsp?lang=RUS",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 118672,
+        "html_links": 206,
+        "rss": [],
+        "sitemap": [],
+        "related_links": [
+          "https://t.me/s/NBKR_news"
+        ]
+      },
+      {
+        "url": "https://www.nbkr.kg/index.jsp?lang=ENG",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:41:47.292464+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.nbkr.kg/index.jsp?lang=ENG",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 91723,
+        "html_links": 204,
+        "rss": [],
+        "sitemap": [],
+        "related_links": [
+          "https://t.me/s/NBKR_news"
+        ]
+      },
+      {
+        "url": "https://www.nbkr.kg/all_news.jsp?news_type=news-main&lang=RUS",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:41:48.493648+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.nbkr.kg/all_news.jsp?news_type=news-main&lang=RUS",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 1005101,
+        "html_links": 431,
+        "rss": [],
+        "sitemap": [],
+        "related_links": [
+          "https://t.me/s/NBKR_news"
+        ]
+      },
+      {
+        "url": "https://www.nbkr.kg/all_news.jsp?news_type=news-main&lang=ENG",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:41:50.440153+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.nbkr.kg/all_news.jsp?news_type=news-main&lang=ENG",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 379883,
+        "html_links": 259,
+        "rss": [],
+        "sitemap": [],
+        "related_links": [
+          "https://t.me/s/NBKR_news"
+        ]
+      },
+      {
+        "url": "https://www.nbkr.kg/all_news.jsp?news_type=news-main&lang=KGZ",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:41:50.927211+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.nbkr.kg/all_news.jsp?news_type=news-main&lang=KGZ",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 1684591,
+        "html_links": 431,
+        "rss": [],
+        "sitemap": [],
+        "related_links": [
+          "https://t.me/s/NBKR_news"
+        ]
+      },
+      {
+        "url": "https://www.nbkr.kg/all_news.jsp?news_type=news-fin&lang=RUS",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:41:52.930316+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.nbkr.kg/all_news.jsp?news_type=news-fin&lang=RUS",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 610456,
+        "html_links": 302,
+        "rss": [],
+        "sitemap": [],
+        "related_links": [
+          "https://t.me/s/NBKR_news"
+        ]
+      },
+      {
+        "url": "https://www.nbkr.kg/all_news.jsp?news_type=news-fin&lang=ENG",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:41:53.409190+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.nbkr.kg/all_news.jsp?news_type=news-fin&lang=ENG",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 577752,
+        "html_links": 302,
+        "rss": [],
+        "sitemap": [],
+        "related_links": [
+          "https://t.me/s/NBKR_news"
+        ]
+      },
+      {
+        "url": "https://www.nbkr.kg/all_news.jsp?news_type=news-fin&lang=KGZ",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:41:54.902201+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.nbkr.kg/all_news.jsp?news_type=news-fin&lang=KGZ",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 852053,
+        "html_links": 303,
+        "rss": [],
+        "sitemap": [],
+        "related_links": [
+          "https://t.me/s/NBKR_news"
+        ]
+      },
+      {
+        "url": "https://www.nbkr.kg/index1.jsp?item=141&lang=RUS",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:41:56.122968+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.nbkr.kg/index1.jsp?item=141&lang=RUS",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 63369,
+        "html_links": 196,
+        "rss": [],
+        "sitemap": [],
+        "related_links": [
+          "https://t.me/s/NBKR_news"
+        ]
+      },
+      {
+        "url": "https://www.nbkr.kg/index1.jsp?item=141&lang=ENG",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:41:56.901610+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.nbkr.kg/index1.jsp?item=141&lang=ENG",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 56514,
+        "html_links": 196,
+        "rss": [],
+        "sitemap": [],
+        "related_links": [
+          "https://t.me/s/NBKR_news"
+        ]
+      },
+      {
+        "url": "https://www.nbkr.kg/index1.jsp?item=141&lang=KGZ",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:41:58.286713+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.nbkr.kg/index1.jsp?item=141&lang=KGZ",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 61410,
+        "html_links": 186,
+        "rss": [],
+        "sitemap": [],
+        "related_links": [
+          "https://t.me/s/NBKR_news"
+        ]
+      },
+      {
+        "url": "https://www.nbkr.kg/index1.jsp?item=2546&lang=RUS",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:41:59.493278+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.nbkr.kg/index1.jsp?item=2546&lang=RUS",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 99268,
+        "html_links": 280,
+        "rss": [],
+        "sitemap": [],
+        "related_links": [
+          "https://t.me/s/NBKR_news"
+        ]
+      },
+      {
+        "url": "https://www.nbkr.kg/index1.jsp?item=2546&lang=ENG",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:00.870544+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.nbkr.kg/index1.jsp?item=2546&lang=ENG",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 82029,
+        "html_links": 274,
+        "rss": [],
+        "sitemap": [],
+        "related_links": [
+          "https://t.me/s/NBKR_news"
+        ]
+      },
+      {
+        "url": "https://www.nbkr.kg/index1.jsp?item=2546&lang=KGZ",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:01.908742+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.nbkr.kg/index1.jsp?item=2546&lang=KGZ",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 108628,
+        "html_links": 280,
+        "rss": [],
+        "sitemap": [],
+        "related_links": [
+          "https://t.me/s/NBKR_news"
+        ]
+      }
+    ],
+    "robots": {
+      "https://www.nbkr.kg": 404
+    },
+    "historical_check": {
+      "141en-a68eaa26bf1d56.html": {
+        "pdf_links": 0,
+        "target_matches": 0
+      },
+      "2546kg-ec2a5edf009d0e.html": {
+        "pdf_links": 111,
+        "target_matches": 0
+      },
+      "2546ru-07a073a49819cc.html": {
+        "pdf_links": 111,
+        "target_matches": 0
+      },
+      "2546en-1b56143cacf39b.html": {
+        "pdf_links": 105,
+        "target_matches": 0
+      },
+      "141ru-31bd200235f4c2.html": {
+        "pdf_links": 0,
+        "target_matches": 0
+      },
+      "141kg-fc1be12b924b05.html": {
+        "pdf_links": 0,
+        "target_matches": 0
+      }
+    }
+  },
+  "undp": {
+    "source_id": "undp",
+    "entries": [
+      {
+        "url": "https://www.undp.org/kyrgyzstan",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:00.058914+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.undp.org/kyrgyzstan",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 130479,
+        "html_links": 44,
+        "rss": [],
+        "sitemap": [],
+        "related_links": [
+          "https://www.undp.org/kyrgyzstan/news/biodiversity-basis-sustainable-development-country",
+          "https://www.undp.org/kyrgyzstan/stories/three-business-stories-driving-sustainable-development-kyrgyzstan",
+          "https://www.undp.org/kyrgyzstan/news/kyrgyzstan-launches-webinar-series-climate-diplomacy-overseas-missions",
+          "https://www.undp.org/kyrgyzstan/press-releases/legal-aid-becomes-more-accessible-kyrgyzstan-undp-project-supported-finland-concludes-strong-results",
+          "https://www.undp.org/kyrgyzstan/press-releases/undp-and-partners-mark-15-years-joint-efforts-combat-hiv-tuberculosis-and-malaria-kyrgyz-republic",
+          "https://www.undp.org/kyrgyzstan/stories/small-businesses-creating-big-opportunities-women-kyrgyzstan",
+          "https://www.undp.org/kyrgyzstan/stories/driving-change-bishkek-undp-kyrgyz-republic-shifts-gears-electric-mobility",
+          "https://www.undp.org/kyrgyzstan/press-releases/testing-completed-medical-oxygen-production-station-nookat-facility-ready-operation",
+          "https://www.undp.org/kyrgyzstan/press-releases/expanding-sign-language-accessibility-discussed-bishkek",
+          "https://www.undp.org/kyrgyzstan/stories"
+        ]
+      },
+      {
+        "url": "https://www.undp.org/kyrgyzstan/press-releases",
+        "access_status": "unreachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:01.405168+06:00",
+        "limitations": [],
+        "status": 404,
+        "final_url": "https://www.undp.org/kyrgyzstan/press-releases",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 91678
+      }
+    ],
+    "robots": {
+      "https://www.undp.org": 200
+    }
+  },
+  "eeas": {
+    "source_id": "eeas",
+    "entries": [
+      {
+        "url": "https://www.eeas.europa.eu/delegations/kyrgyz-republic_en",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:03.290020+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.eeas.europa.eu/delegations/kyrgyz-republic_en",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 83372,
+        "html_links": 81,
+        "rss": [],
+        "sitemap": [],
+        "related_links": [
+          "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/human-rights-day-statement-by-the-high-representative-on-behalf-of-the-eu-10-december-2026/?utm_source=brevo&utm_medium=email&utm_campaign=AUTOMATED%20-%20Alert%20-%20Newsletter&utm_id=3318"
+        ]
+      }
+    ],
+    "robots": {
+      "https://www.eeas.europa.eu": 200
+    }
+  },
+  "swiss": {
+    "source_id": "swiss",
+    "entries": [
+      {
+        "url": "https://www.schweiz-kirgisistan.eda.admin.ch/en/cooperation-programme-ic",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:03.919014+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.schweiz-kirgisistan.eda.admin.ch/en/cooperation-programme-ic",
+        "content_type": "text/html;charset=utf-8",
+        "bytes": 93719,
+        "html_links": 11,
+        "rss": [],
+        "sitemap": [
+          "https://www.schweiz-kirgisistan.eda.admin.ch/sitemap.xml"
+        ],
+        "related_links": []
+      },
+      {
+        "url": "https://www.schweiz-kirgisistan.eda.admin.ch/en/welcome",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:06.739246+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.schweiz-kirgisistan.eda.admin.ch/en/welcome",
+        "content_type": "text/html;charset=utf-8",
+        "bytes": 96618,
+        "html_links": 10,
+        "rss": [],
+        "sitemap": [
+          "https://www.schweiz-kirgisistan.eda.admin.ch/sitemap.xml"
+        ],
+        "related_links": []
+      }
+    ],
+    "robots": {
+      "https://www.schweiz-kirgisistan.eda.admin.ch": 200
+    }
+  },
+  "jica": {
+    "source_id": "jica",
+    "entries": [
+      {
+        "url": "https://www.jica.go.jp/english/overseas/kyrgyz/office/index.html",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:07.410017+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.jica.go.jp/english/overseas/kyrgyz/office/index.html",
+        "content_type": "text/html",
+        "bytes": 38528,
+        "html_links": 61,
+        "rss": [],
+        "sitemap": [],
+        "related_links": [
+          "https://www.jica.go.jp/english/sitemap/"
+        ]
+      }
+    ],
+    "robots": {
+      "https://www.jica.go.jp": 404
+    }
+  },
+  "germany": {
+    "source_id": "germany",
+    "entries": [
+      {
+        "url": "https://www.giz.de/en/regions/asia/kyrgyzstan",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:04.863007+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.giz.de/en/regions/asia/kyrgyzstan",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 117679,
+        "html_links": 104,
+        "rss": [],
+        "sitemap": [],
+        "related_links": [
+          "https://www.giz.de/en/newsroom",
+          "https://www.giz.de/en/newsroom/news",
+          "https://www.giz.de/en/newsroom/stories",
+          "https://www.giz.de/en/newsroom/newsletter",
+          "https://www.giz.de/en/newsroom/press",
+          "https://www.giz.de/en/newsroom/downloads"
+        ]
+      },
+      {
+        "url": "https://www.bmz.de/en",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:09.445594+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.bmz.de/en",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 166282,
+        "html_links": 42,
+        "rss": [
+          "https://www.bmz.de/en/feed.rss"
+        ],
+        "sitemap": [
+          "https://www.bmz.de/service-sitemap-ee4d82b2cdae1e61dab443bdab855e78-sitemap_index.xml",
+          "https://www.bmz.de/service-sitemap-bca1a9069dd36d0a40e7783a263b767b-sitemap_index.xml"
+        ],
+        "related_links": [
+          "https://www.bmz.de/en/news",
+          "https://www.bmz.de/en/news/press-releases/visit-to-iraq-334854",
+          "https://www.bmz.de/en/news/press-releases/indonesien-reise-318770",
+          "https://www.bmz.de/en/news/speeches-and-contributions/op-ed-alabali-radovan-schulze-unicef-336196",
+          "https://www.bmz.de/en/news/press-releases/undp-bonn-335738",
+          "https://www.bmz.de/en/news/press-releases/joint-press-release-bmukn-bmz-cop31-335072",
+          "https://www.bmz.de/en/news/press-releases/schulze-unicef-334844",
+          "https://www.bmz.de/en/news/press-releases/un-biodiversity-conference-330324"
+        ]
+      },
+      {
+        "url": "https://www.bmz.de/en/feed.rss",
+        "access_status": "reachable",
+        "collection_method": "rss_atom",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [
+          "2026-06-01",
+          "2026-08-17",
+          "2026-08-24",
+          "2026-10-06",
+          "2026-10-15",
+          "2026-10-26",
+          "2026-11-16",
+          "2026-11-18",
+          "2026-11-22",
+          "2026-12-04"
+        ],
+        "content_access": "feed_only",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:11.230491+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.bmz.de/en/feed.rss",
+        "content_type": "application/rss+xml;charset=UTF-8",
+        "bytes": 6850,
+        "feed_items": 10
+      }
+    ],
+    "robots": {
+      "https://www.giz.de": 200,
+      "https://www.bmz.de": 200
+    }
+  },
+  "edb": {
+    "source_id": "edb",
+    "entries": [
+      {
+        "url": "https://www.eabr.org/en/about/country/kyrgyzstan/strategy/",
+        "access_status": "unreachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:41:48.151581+06:00",
+        "limitations": [
+          "_ssl.c:983: The handshake operation timed out"
+        ]
+      }
+    ],
+    "robots": {}
+  },
+  "koica": {
+    "source_id": "koica",
+    "entries": [
+      {
+        "url": "https://koica.go.kr/koica_kr/863/subview.do",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:10.010908+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://koica.go.kr/koica_kr/863/subview.do",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 233214,
+        "html_links": 259,
+        "rss": [],
+        "sitemap": [],
+        "related_links": []
+      }
+    ],
+    "robots": {
+      "https://koica.go.kr": 200
+    }
+  },
+  "norway": {
+    "source_id": "norway",
+    "entries": [
+      {
+        "url": "https://www.norway.no/en/",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:12.172438+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.norway.no/en/",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 60491,
+        "html_links": 220,
+        "rss": [],
+        "sitemap": [
+          "https://www.norway.no/sitemapindex.xml"
+        ],
+        "related_links": []
+      }
+    ],
+    "robots": {
+      "https://www.norway.no": 200
+    }
+  },
+  "uk": {
+    "source_id": "uk",
+    "entries": [
+      {
+        "url": "https://www.gov.uk/world/news-and-events-kyrgyzstan",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:12.100660+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.gov.uk/world/news-and-events-kyrgyzstan",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 57485,
+        "html_links": 45,
+        "rss": [],
+        "sitemap": [
+          "https://www.gov.uk/sitemap.xml"
+        ],
+        "related_links": [
+          "https://www.gov.uk/world/kyrgyzstan/news"
+        ]
+      },
+      {
+        "url": "https://www.gov.uk/world/kyrgyzstan/news.ru",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:13.624795+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.gov.uk/world/kyrgyzstan/news.ru",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 57722,
+        "html_links": 46,
+        "rss": [],
+        "sitemap": [
+          "https://www.gov.uk/sitemap.xml"
+        ],
+        "related_links": [
+          "https://www.gov.uk/world/kyrgyzstan/news.ru#content",
+          "https://www.gov.uk/world/kyrgyzstan/news"
+        ]
+      }
+    ],
+    "robots": {
+      "https://www.gov.uk": 200
+    }
+  },
+  "news24": {
+    "source_id": "news24",
+    "entries": [
+      {
+        "url": "https://24.kg/",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:13.741908+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://24.kg/",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 485794,
+        "html_links": 136,
+        "rss": [],
+        "sitemap": [
+          "https://24.kg/sitemap.xml",
+          "https://24.kg/news-sitemap.xml"
+        ],
+        "related_links": [
+          "https://t.me/news24kg/"
+        ]
+      },
+      {
+        "url": "https://24.kg/english/",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:15.639099+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://24.kg/en",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 375529,
+        "html_links": 64,
+        "rss": [],
+        "sitemap": [
+          "https://24.kg/sitemap.xml",
+          "https://24.kg/news-sitemap.xml"
+        ],
+        "related_links": [
+          "https://t.me/news24kg/"
+        ]
+      },
+      {
+        "url": "https://24.kg/news-sitemap.xml",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:46:37.116957+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://24.kg/news-sitemap.xml",
+        "content_type": "text/xml; charset=utf-8",
+        "bytes": 161457
+      },
+      {
+        "url": "https://24.kg/sitemap.xml",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:46:39.028094+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://24.kg/sitemap.xml",
+        "content_type": "text/xml; charset=utf-8",
+        "bytes": 32103
+      }
+    ],
+    "robots": {
+      "https://24.kg": 200
+    }
+  },
+  "cabinet": {
+    "source_id": "cabinet",
+    "entries": [
+      {
+        "url": "https://www.gov.kg/ru/post/all",
+        "access_status": "unreachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:41:44.175418+06:00",
+        "limitations": [
+          "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)"
+        ]
+      },
+      {
+        "url": "https://www.gov.kg/ru",
+        "access_status": "unreachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:41:46.117754+06:00",
+        "limitations": [
+          "_ssl.c:983: The handshake operation timed out"
+        ]
+      },
+      {
+        "url": "https://www.gov.kg/en",
+        "access_status": "unreachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:41:59.790319+06:00",
+        "limitations": [
+          "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)"
+        ]
+      },
+      {
+        "url": "https://www.gov.kg/",
+        "access_status": "unreachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:01.560813+06:00",
+        "limitations": [
+          "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)"
+        ]
+      },
+      {
+        "url": "https://www.gov.kg/ky/post/all",
+        "access_status": "unreachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:03.948703+06:00",
+        "limitations": [
+          "_ssl.c:983: The handshake operation timed out"
+        ]
+      },
+      {
+        "url": "https://www.gov.kg/en/post/all",
+        "access_status": "unreachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:17.821102+06:00",
+        "limitations": [
+          "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)"
+        ]
+      }
+    ],
+    "robots": {},
+    "verified_existing_route": [
+      {
+        "url": "https://www.gov.kg/ru/post/all",
+        "status": 200,
+        "cards": 10
+      },
+      {
+        "url": "https://www.gov.kg/ky/post/all",
+        "status": 200,
+        "cards": 10
+      },
+      {
+        "url": "https://www.gov.kg/en/post/all",
+        "status": 200,
+        "cards": 10
+      }
+    ],
+    "historical_check": {
+      "ru": [
+        {
+          "url": "https://www.gov.kg/ru/post/s/26893-adam-ukuktary-boyunca-koordinaciyalyk-kenestin-kezektegi-oturumu-minkab-toragasynyn-orun-basary-ulan-mamatkanovdun-toragalygy-aldynda-ottu",
+          "date": [
+            "23",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ru/post/s/26891-prezidenttin-ozgoco-tapsyrmalar-boyunca-ataiyn-okulu-bakyt-torobaev-kyzylkyyadagy-masina-kuruu-zavodunun-isi-menen-taanysty",
+          "date": [
+            "23",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ru/post/s/26890-baldar-ukugu-boyunca-yigarym-ukuktuu-okul-mamlekettik-organdar-menen-yuniseftin-kyzmattastygynyn-birgelesken-zyldyk-serep-kyluuga-katysty",
+          "date": [
+            "23",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ru/post/s/26889-ministrler-kabinetinin-toragasy-adylbek-kasymaliev-saxmat-boyunca-kyrgyz-respublikasynyn-prezidentinin-kubogunun-finalynyn-acylysyna-katysty",
+          "date": [
+            "23",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ru/post/s/26888-minkab-toragasy-adylbek-kasymalievdin-zetekciligi-astynda-ministrler-kabinetinin-kezektegi-zyiyny-otkoruldu",
+          "date": [
+            "22",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ru/post/s/26883-minkab-toragasy-adylbek-kasymaliev-azerbaizandyn-monopoliyaga-karsy-kozomol-zana-kerektoo-rynogun-kozomoldoo-boyunca-mamlekettik-agenttiginin-toragasy-elnur-bagirov-menen-zolugustu",
+          "date": [
+            "22",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ru/post/s/26882-ministrler-kabinetinin-toragasy-adylbek-kasymaliev-kuunun-zany-imaratynyn-acylysyna-katysty",
+          "date": [
+            "22",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ru/post/s/26880-minkab-toragasy-adylbek-kasymaliev-energetika-tarmagynyn-kyzmatkerlerin-kesiptik-mairamy-menen-kuttuktady",
+          "date": [
+            "22",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ru/post/s/26879-mailuu-suu-gesinin-kurulusu-2027-zyly-zazynda-bastalat",
+          "date": [
+            "21",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ru/post/s/26878-prezidenttin-ozgoco-tapsyrmalar-boyunca-ataiyn-okulu-bakyt-torobaev-kara-kol-saaryndagy-dostuk-zavodunun-abaly-menen-taanysty",
+          "date": [
+            "21",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ru/post/s/26877-krvi-menen-ooruunun-osusuno-bailanystuu-22-dekabrdan-31-dekabrga-ceiin-kanikul-zana-mamlekettik-organdar-ucun-ubaktyluu-is-rezimi-kirgizilet",
+          "date": [
+            "21",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ru/post/s/26875-ministrler-kabinetinin-toragasy-adylbek-kasymalievdin-uluttuk-koopsuzduk-organdarynyn-kyzmatkerlerinin-kununo-karata-kuttuktoosu",
+          "date": [
+            "20",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ru/post/s/26876-prinyato-postanovlenie-o-realizacii-pilotnogo-proekta-po-predostavleniyu-gosuslug-ministerstvom-truda-socialnogo-obespeceniya-i-migracii-posredstvom-servisnogo-centra",
+          "date": [
+            "18",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ru/post/s/26874-minkab-toragasy-adylbek-kasymaliev-v-eldik-kurultaida-bayandama-zasady",
+          "date": [
+            "18",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ru/post/s/26873-minkab-toragasynyn-orun-basary-erlist-akunbekov-kytai-kyrgyzstan-ozbekstan-temir-zolun-kuruudagy-atkarylgan-ister-zana-aldydagy-plandarga-bailanystuu-zyiynga-katysty",
+          "date": [
+            "17",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ru/post/s/26872-minkab-toragasy-adylbek-kasymaliev-ilim-innovaciyalar-zana-zany-texnologiyalar-boyunca-kenestin-zyiynyn-otkordu",
+          "date": [
+            "17",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ru/post/s/26871-minkab-toragasy-adylbek-kasymaliev-a-toktonaliev-atyndagy-biskek-finansy-ekonomikalyk-texnikumunun-95-zyldyk-maarakesine-katysty",
+          "date": [
+            "17",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ru/post/s/26870-minkab-toragasynyn-birinci-orun-basary-daniyar-amangeldiev-ysyk-kol-oblusunda-kun-elektr-stanciyasynyn-acylys-azemine-katysty",
+          "date": [
+            "16",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ru/post/s/26869-prezidenttin-ozgoco-tapsyrmalar-boyunca-ataiyn-okulu-bakyt-torobaev-cui-oblusundagy-ayanty-202-gektardy-tuzgon-onor-zaiaimagyn-onukturuu-maseleleri-boyunca-kenesme-otkordu",
+          "date": [
+            "16",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ru/post/s/26868-minkab-toragasy-adylbek-kasymaliev-kyrgyzstandyn-ekonomikasy-2-trln-somduk-cekten-asty",
+          "date": [
+            "16",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ru/post/s/26867-manas-saarynda-asma-zoldun-kurulusuna-kapsula-saluu-azemi-bolup-ottu",
+          "date": [
+            "15",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ru/post/s/26866-ministrler-kabinetinin-toragasy-adylbek-kasymaliev-os-saarynda-asma-zoldun-kurulusun-bastoo-ucun-kapsula-saluu-azemine-katysty",
+          "date": [
+            "15",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ru/post/s/26865-ministrler-kabinetinin-toragasy-adylbek-kasymaliev-mamlekettik-organdardyn-kyzmatkerlerine-ministrler-kabinetinin-ardak-gramotalaryn-tapsyrdy",
+          "date": [
+            "15",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ru/post/s/26864-ministrler-kabinetinin-toragasy-mamlekettik-baskaruu-sistemasyn-debyurokratizaciyaloo-boyunca-vedomstvolor-aralyk-komissiyanyn-kezektegi-zyiynyn-otkordu",
+          "date": [
+            "14",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ru/post/s/26863-zamestitel-glavy-kabmina-ulan-mamatkanov-oznakomilsya-s-deyatelnostyu-i-sostoyaniem-socialnyx-obektov-goroda-batken",
+          "date": [
+            "12",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ru/post/s/26862-minkab-toragasy-adylbek-kasymalievdin-moskvaga-bolgon-zumus-sapary-ayaktady",
+          "date": [
+            "12",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ru/post/s/26861-minkab-toragasynyn-orun-basary-erlist-akunbekovdun-zetekciliginde-zylytuu-mezgiline-bailanystuu-respublikalyk-stabdyn-zyiyny-otkoruldu",
+          "date": [
+            "11",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ru/post/s/26860-minkab-toragasy-adylbek-kasymaliev-kms-okmot-bascylary-kenesinin-zyiynyna-katysty",
+          "date": [
+            "11",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ru/post/s/26859-minkab-toragasynyn-orun-basary-ulan-mamatkanov-batken-oblusundagy-salamattykty-saktoo-zana-bilim-beruu-mekemelerinin-abalyn-tekserdi",
+          "date": [
+            "11",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ru/post/s/26858-minkab-toragasy-adylbek-kasymaliev-kms-okmot-bascylary-menen-birgelikte-moskino-parkyndagy-tartuu-ayantcalaryn-korup-cykty",
+          "date": [
+            "11",
+            "Декабрь",
+            "2026"
+          ]
+        }
+      ],
+      "ky": [
+        {
+          "url": "https://www.gov.kg/ky/post/s/26893-adam-ukuktary-boyunca-koordinaciyalyk-kenestin-kezektegi-oturumu-minkab-toragasynyn-orun-basary-ulan-mamatkanovdun-toragalygy-aldynda-ottu",
+          "date": [
+            "23",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ky/post/s/26891-prezidenttin-ozgoco-tapsyrmalar-boyunca-ataiyn-okulu-bakyt-torobaev-kyzylkyyadagy-masina-kuruu-zavodunun-isi-menen-taanysty",
+          "date": [
+            "23",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ky/post/s/26890-baldar-ukugu-boyunca-yigarym-ukuktuu-okul-mamlekettik-organdar-menen-yuniseftin-kyzmattastygynyn-birgelesken-zyldyk-serep-kyluuga-katysty",
+          "date": [
+            "23",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ky/post/s/26889-ministrler-kabinetinin-toragasy-adylbek-kasymaliev-saxmat-boyunca-kyrgyz-respublikasynyn-prezidentinin-kubogunun-finalynyn-acylysyna-katysty",
+          "date": [
+            "23",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ky/post/s/26888-minkab-toragasy-adylbek-kasymalievdin-zetekciligi-astynda-ministrler-kabinetinin-kezektegi-zyiyny-otkoruldu",
+          "date": [
+            "22",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ky/post/s/26883-minkab-toragasy-adylbek-kasymaliev-azerbaizandyn-monopoliyaga-karsy-kozomol-zana-kerektoo-rynogun-kozomoldoo-boyunca-mamlekettik-agenttiginin-toragasy-elnur-bagirov-menen-zolugustu",
+          "date": [
+            "22",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ky/post/s/26882-ministrler-kabinetinin-toragasy-adylbek-kasymaliev-kuunun-zany-imaratynyn-acylysyna-katysty",
+          "date": [
+            "22",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ky/post/s/26880-minkab-toragasy-adylbek-kasymaliev-energetika-tarmagynyn-kyzmatkerlerin-kesiptik-mairamy-menen-kuttuktady",
+          "date": [
+            "22",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ky/post/s/26879-mailuu-suu-gesinin-kurulusu-2027-zyly-zazynda-bastalat",
+          "date": [
+            "21",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ky/post/s/26878-prezidenttin-ozgoco-tapsyrmalar-boyunca-ataiyn-okulu-bakyt-torobaev-kara-kol-saaryndagy-dostuk-zavodunun-abaly-menen-taanysty",
+          "date": [
+            "21",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ky/post/s/26877-krvi-menen-ooruunun-osusuno-bailanystuu-22-dekabrdan-31-dekabrga-ceiin-kanikul-zana-mamlekettik-organdar-ucun-ubaktyluu-is-rezimi-kirgizilet",
+          "date": [
+            "21",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ky/post/s/26875-ministrler-kabinetinin-toragasy-adylbek-kasymalievdin-uluttuk-koopsuzduk-organdarynyn-kyzmatkerlerinin-kununo-karata-kuttuktoosu",
+          "date": [
+            "20",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ky/post/s/26874-minkab-toragasy-adylbek-kasymaliev-v-eldik-kurultaida-bayandama-zasady",
+          "date": [
+            "18",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ky/post/s/26873-minkab-toragasynyn-orun-basary-erlist-akunbekov-kytai-kyrgyzstan-ozbekstan-temir-zolun-kuruudagy-atkarylgan-ister-zana-aldydagy-plandarga-bailanystuu-zyiynga-katysty",
+          "date": [
+            "17",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ky/post/s/26872-minkab-toragasy-adylbek-kasymaliev-ilim-innovaciyalar-zana-zany-texnologiyalar-boyunca-kenestin-zyiynyn-otkordu",
+          "date": [
+            "17",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ky/post/s/26871-minkab-toragasy-adylbek-kasymaliev-a-toktonaliev-atyndagy-biskek-finansy-ekonomikalyk-texnikumunun-95-zyldyk-maarakesine-katysty",
+          "date": [
+            "17",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ky/post/s/26870-minkab-toragasynyn-birinci-orun-basary-daniyar-amangeldiev-ysyk-kol-oblusunda-kun-elektr-stanciyasynyn-acylys-azemine-katysty",
+          "date": [
+            "16",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ky/post/s/26869-prezidenttin-ozgoco-tapsyrmalar-boyunca-ataiyn-okulu-bakyt-torobaev-cui-oblusundagy-ayanty-202-gektardy-tuzgon-onor-zaiaimagyn-onukturuu-maseleleri-boyunca-kenesme-otkordu",
+          "date": [
+            "16",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ky/post/s/26868-minkab-toragasy-adylbek-kasymaliev-kyrgyzstandyn-ekonomikasy-2-trln-somduk-cekten-asty",
+          "date": [
+            "16",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ky/post/s/26867-manas-saarynda-asma-zoldun-kurulusuna-kapsula-saluu-azemi-bolup-ottu",
+          "date": [
+            "15",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ky/post/s/26866-ministrler-kabinetinin-toragasy-adylbek-kasymaliev-os-saarynda-asma-zoldun-kurulusun-bastoo-ucun-kapsula-saluu-azemine-katysty",
+          "date": [
+            "15",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ky/post/s/26865-ministrler-kabinetinin-toragasy-adylbek-kasymaliev-mamlekettik-organdardyn-kyzmatkerlerine-ministrler-kabinetinin-ardak-gramotalaryn-tapsyrdy",
+          "date": [
+            "15",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ky/post/s/26864-ministrler-kabinetinin-toragasy-mamlekettik-baskaruu-sistemasyn-debyurokratizaciyaloo-boyunca-vedomstvolor-aralyk-komissiyanyn-kezektegi-zyiynyn-otkordu",
+          "date": [
+            "14",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ky/post/s/26862-minkab-toragasy-adylbek-kasymalievdin-moskvaga-bolgon-zumus-sapary-ayaktady",
+          "date": [
+            "12",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ky/post/s/26861-minkab-toragasynyn-orun-basary-erlist-akunbekovdun-zetekciliginde-zylytuu-mezgiline-bailanystuu-respublikalyk-stabdyn-zyiyny-otkoruldu",
+          "date": [
+            "11",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ky/post/s/26860-minkab-toragasy-adylbek-kasymaliev-kms-okmot-bascylary-kenesinin-zyiynyna-katysty",
+          "date": [
+            "11",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ky/post/s/26859-minkab-toragasynyn-orun-basary-ulan-mamatkanov-batken-oblusundagy-salamattykty-saktoo-zana-bilim-beruu-mekemelerinin-abalyn-tekserdi",
+          "date": [
+            "11",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ky/post/s/26858-minkab-toragasy-adylbek-kasymaliev-kms-okmot-bascylary-menen-birgelikte-moskino-parkyndagy-tartuu-ayantcalaryn-korup-cykty",
+          "date": [
+            "11",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ky/post/s/26855-kyrgyz-respublikasynyn-ministrler-kabinetinin-toragasy-adylbek-kasymalievdin-el-aralyk-toolor-kununo-karata-kuttuktoosu",
+          "date": [
+            "11",
+            "Декабрь",
+            "2026"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/ky/post/s/26857-ministrler-kabinetinin-toragasy-adylbek-kasymaliev-evraziyalyk-okmottor-aralyk-kenestin-zyiynyna-katysty",
+          "date": [
+            "10",
+            "Декабрь",
+            "2026"
+          ]
+        }
+      ],
+      "en": [
+        {
+          "url": "https://www.gov.kg/en/post/s/25166-prezidenttin-administraciyasynyn-maalymattyk-sayasat-kyzmatynyn-tusundurmosu",
+          "date": [
+            "17",
+            "Апрель",
+            "2025"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/en/post/s/23704-minkab-toragasy-akylbek-zaparov-london-saarynda-maineks-evraziya-2023-too-ken-el-aralyk-konferenciyasyna-katysty",
+          "date": [
+            "27",
+            "Ноябрь",
+            "2023"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/en/post/s/23703-akylbek-zaparov-uluu-britaniyanyn-tysky-ister-ministri-devid-kemeron-menen-eki-taraptuu-kyzmattasuunu-aktivdestiruu-boyunca-suilostu",
+          "date": [
+            "27",
+            "Ноябрь",
+            "2023"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/en/post/s/23598-evraziya-okmottor-aralyk-kenesinin-zyiynynyn-sonunda-bir-katar-dokumentterge-kol-koyuldu",
+          "date": [
+            "26",
+            "Октябрь",
+            "2023"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/en/post/s/23597-kms-okmot-bascylar-kenesinin-oturumunun-zyiyntygy-boyunca-bir-katar-dokumentterge-kol-koyuldu",
+          "date": [
+            "26",
+            "Октябрь",
+            "2023"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/en/post/s/23596-minkab-toragasy-akylbek-zaparov-ar-bir-integraciyanyn-kyimyldatkyc-kucu-oz-ara-paidaluu-ekonomikalyk-kyzmattastyk-ucun-zagymduu-sarttardy-tuzuu",
+          "date": [
+            "26",
+            "Октябрь",
+            "2023"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/en/post/s/23589-evraziya-okmottor-aralyk-kenesinin-tar-kuramdagy-zyiyny-ottu",
+          "date": [
+            "26",
+            "Октябрь",
+            "2023"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/en/post/s/23595-skuga-muco-mamleketterdin-okmot-bascylarynyn-kenesinin-zyiynynyn-zyiyntygy-boyunca-zmk-okuldoru-ucun-bildiruu",
+          "date": [
+            "26",
+            "Октябрь",
+            "2023"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/en/post/s/23594-skuga-muco-mamleketterdin-okmot-bascylarynyn-kenesinin-zyiynynyn-zyiyntygy-boyunca-bir-katar-dokumentterge-kol-koyuldu",
+          "date": [
+            "26",
+            "Октябрь",
+            "2023"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/en/post/s/23593-minkab-toragasy-akylbek-zaparov-skunun-sammitinde-bizdin-uyum-acyk-zana-suroo-talapka-ee-munun-dalili-sku-ui-bulosunun-keneiisi",
+          "date": [
+            "26",
+            "Октябрь",
+            "2023"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/en/post/s/23588-biskekte-kyrgyz-respublikasynyn-toragalygy-aldynda-sanxai-kyzmattastyk-uyumuna-muco-mamleketterdin-okmot-bascylarynyn-zyiyny-bastaldy",
+          "date": [
+            "26",
+            "Октябрь",
+            "2023"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/en/post/s/23585-minkab-bascysy-akylbek-zaparov-zana-irandyn-birinci-vice-prezidenti-moxammad-moxber-eki-taraptuu-kyzmattastyk-maselesin-talkuulady",
+          "date": [
+            "25",
+            "Октябрь",
+            "2023"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/en/post/s/23581-kytaidyn-mamlekettik-kenesinin-premeri-li-cyandyn-kyrgyzstanga-bolgon-rasmii-saparynyn-zurusundo-bir-katar-makuldasuularga-kol-koyuldu",
+          "date": [
+            "25",
+            "Октябрь",
+            "2023"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/en/post/s/23580-minkab-toragasy-akylbek-zaparov-kytaidyn-mamlekettik-kenesinin-premeri-li-cyan-menen-keneitilgen-kuramda-suilosuulordu-otkordu",
+          "date": [
+            "25",
+            "Октябрь",
+            "2023"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/en/post/s/23576-ustubuzdogu-zyldyn-26-oktyabrynda-biskekte-skuga-kmsga-muco-mamleketterdin-okmot-bascylarynyn-kenesinin-zana-evraziya-okmottor-aralyk-kenesinin-zyiyndary-otot",
+          "date": [
+            "24",
+            "Октябрь",
+            "2023"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/en/post/s/23270-ministrler-kabinetinin-tragasynyn-orun-basary-edil-baysalov-amerikalyk-spacex-kompaniyasynyn-kldr-menen-sylshlrd-tkrd",
+          "date": [
+            "21",
+            "Июль",
+            "2023"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/en/post/s/22722-ministrler-kabineti-energiyanyn-kayra-zharaluuchu-bulaktary-boyuncha-dolboorlordu-ishke-ashyruu-chn-kelechekt-uchastoktordun-tizmesin-krstt",
+          "date": [
+            "10",
+            "Март",
+            "2023"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/en/post/s/21972-kr-ukmk-maalymdayt",
+          "date": [
+            "26",
+            "Сентябрь",
+            "2022"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/en/post/s/21965-kr-ukmknyn-chek-ara-kyzmaty-kabarlayt-tamdyk-chek-ara-zastavasy-boyuncha",
+          "date": [
+            "23",
+            "Сентябрь",
+            "2022"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/en/post/s/21959-2022-zhyldyn-22-sentyabryna-karata-kr-timnin-bildirs",
+          "date": [
+            "22",
+            "Сентябрь",
+            "2022"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/en/post/s/21952-kr-ukmknyn-chek-ara-kyzmaty-kabarlayt-21-sentyabry-saat-1900g-karata-maalymat",
+          "date": [
+            "21",
+            "Сентябрь",
+            "2022"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/en/post/s/21951-kyrgyz-respublikasynyn-tyshky-ishter-ministrliginin-2022-zhyldyn-21-sentyabryndagy-kommentariyi",
+          "date": [
+            "21",
+            "Сентябрь",
+            "2022"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/en/post/s/21947-kr-ukmknyn-chek-ara-kyzmaty-kabarlayt-21-sentyabry-saat-0900g-karata-maalymat",
+          "date": [
+            "21",
+            "Сентябрь",
+            "2022"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/en/post/s/21949-prezident-sadyr-zhaparovdun-buunun-bashky-assambleyasynyn-77-sessiyasynyn-zhalpy-debattarynda-sylgn-sz",
+          "date": [
+            "20",
+            "Сентябрь",
+            "2022"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/en/post/s/21946-2022-zhyldyn-18-20-sentyabryna-karata-kyrgyz-tazhik-chek-arasyndagy-kyrdaalga-tiyisht-chet-eldik-basylmalardyn-serebi",
+          "date": [
+            "20",
+            "Сентябрь",
+            "2022"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/en/post/s/21942-ministerstvo-zdravookhraneniya-soobshchaet-po-sostoyaniyu-na-utro-200922",
+          "date": [
+            "20",
+            "Сентябрь",
+            "2022"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/en/post/s/21941-tyshky-ishter-ministrligi-maalymdayt",
+          "date": [
+            "19",
+            "Сентябрь",
+            "2022"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/en/post/s/21933-prezident-sadyr-zhaparovdun-kyrgyzstandyn-eline-kayryluusu",
+          "date": [
+            "19",
+            "Сентябрь",
+            "2022"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/en/post/s/21932-kyrgyz-respublikasynyn-uluttuk-koopsuzduk-mamlekettik-komitetinin-chek-ara-kyzmaty-maalymdayt-19-sentyabry-saat-0800g-karata",
+          "date": [
+            "19",
+            "Сентябрь",
+            "2022"
+          ]
+        },
+        {
+          "url": "https://www.gov.kg/en/post/s/21931-kr-salamattyk-saktoo-ministrligi-maalymdayt-180922-2200-maalymat",
+          "date": [
+            "18",
+            "Сентябрь",
+            "2022"
+          ]
+        }
+      ]
+    }
+  },
+  "tazabek": {
+    "source_id": "tazabek",
+    "entries": [
+      {
+        "url": "https://www.tazabek.kg/",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:18.009260+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.tazabek.kg/",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 176006,
+        "html_links": 153,
+        "rss": [
+          "https://www.tazabek.kg/rss/news.rss"
+        ],
+        "sitemap": [
+          "http://www.tazabek.kg/sitemap.xml"
+        ],
+        "related_links": [
+          "https://t.me/+996552110807",
+          "https://t.me/+996554202963"
+        ]
+      },
+      {
+        "url": "https://www.tazabek.kg/rss/news.rss",
+        "access_status": "reachable",
+        "collection_method": "rss_atom",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [
+          "2026-12-23"
+        ],
+        "content_access": "feed_only",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:21.167980+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.tazabek.kg/rss/news.rss",
+        "content_type": "application/xml",
+        "bytes": 21159,
+        "feed_items": 30
+      }
+    ],
+    "robots": {
+      "https://www.tazabek.kg": 200
+    }
+  },
+  "akipress": {
+    "source_id": "akipress",
+    "entries": [
+      {
+        "url": "https://akipress.org/",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:14.788112+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://akipress.org/",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 400546,
+        "html_links": 634,
+        "rss": [],
+        "sitemap": [],
+        "related_links": [
+          "https://t.me/akipress"
+        ]
+      },
+      {
+        "url": "https://kg.akipress.org/",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:19.226294+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://kg.akipress.org/",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 125049,
+        "html_links": 158,
+        "rss": [],
+        "sitemap": [],
+        "related_links": [
+          "https://t.me/akipress",
+          "https://kg.akipress.org/rss/"
+        ]
+      },
+      {
+        "url": "https://kg.akipress.org/rss/",
+        "access_status": "reachable",
+        "collection_method": "rss_atom",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [
+          "2024-06-13",
+          "2025-03-10",
+          "2026-08-05",
+          "2026-11-21",
+          "2026-11-28",
+          "2026-12-06"
+        ],
+        "content_access": "feed_only",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:46:37.115172+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://kg.akipress.org/rss/",
+        "content_type": "application/xml",
+        "bytes": 19338,
+        "feed_items": 30
+      }
+    ],
+    "robots": {
+      "https://akipress.org": 200,
+      "https://kg.akipress.org": 200
+    }
+  },
+  "economist": {
+    "source_id": "economist",
+    "entries": [
+      {
+        "url": "https://economist.kg/",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [
+          "2026-11-18",
+          "2026-11-26",
+          "2026-11-27",
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-03",
+          "2026-12-04",
+          "2026-12-05",
+          "2026-12-06",
+          "2026-12-07",
+          "2026-12-10",
+          "2026-12-11",
+          "2026-12-14",
+          "2026-12-16",
+          "2026-12-17",
+          "2026-12-18",
+          "2026-12-20",
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23"
+        ],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:21.918530+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://economist.kg/",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 680681,
+        "html_links": 150,
+        "rss": [
+          "https://economist.kg/rss/"
+        ],
+        "sitemap": [
+          "https://economist.kg/sitemap.xml",
+          "https://economist-translator.flat-heart-5025.workers.dev/hreflang.xml",
+          "https://economist.kg/sitemap-news/",
+          "https://economist.kg/en/sitemap-news/"
+        ],
+        "related_links": [
+          "https://t.me/economist_kg",
+          "https://economist.kg/archive/",
+          "https://economist.kg/novosti/2026/12/23/podriadchika-stroitelstva-kanala-nurgazieva-v-batkene-oshtrafovali-na-200-tysiach-somov/",
+          "https://economist.kg/tag/novosti/",
+          "https://economist.kg/novosti/2026/12/23/kyrgyzstan-i-kazakhstan-obsudili-upravlenie-vodnymi-resursami-v-2027-godu/",
+          "https://economist.kg/novosti/2026/12/23/v-zhilom-dome-v-manase-nashli-5-810-pachek-sigaret-bez-aktsiznykh-marok/"
+        ]
+      },
+      {
+        "url": "https://economist.kg/rss/",
+        "access_status": "reachable",
+        "collection_method": "rss_atom",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [
+          "2026-12-22",
+          "2026-12-23"
+        ],
+        "content_access": "feed_only",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:23.345318+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://economist.kg/rss/",
+        "content_type": "text/xml; charset=utf-8",
+        "bytes": 231978,
+        "feed_items": 100
+      },
+      {
+        "url": "https://economist.kg/archive/",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [
+          "2026-12-22",
+          "2026-12-23"
+        ],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:46:37.114152+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://economist.kg/archive/",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 370026,
+        "html_links": 93,
+        "rss": [
+          "https://economist.kg/rss/"
+        ],
+        "sitemap": [
+          "https://economist.kg/sitemap.xml",
+          "https://economist-translator.flat-heart-5025.workers.dev/hreflang.xml",
+          "https://economist.kg/sitemap-news/",
+          "https://economist.kg/en/sitemap-news/"
+        ],
+        "related_links": [
+          "https://economist.kg/archive/",
+          "https://t.me/economist_kg",
+          "https://economist.kg/novosti/2026/12/23/podriadchika-stroitelstva-kanala-nurgazieva-v-batkene-oshtrafovali-na-200-tysiach-somov/",
+          "https://economist.kg/tag/novosti/",
+          "https://economist.kg/novosti/2026/12/23/kyrgyzstan-i-kazakhstan-obsudili-upravlenie-vodnymi-resursami-v-2027-godu/",
+          "https://economist.kg/novosti/2026/12/23/v-zhilom-dome-v-manase-nashli-5-810-pachek-sigaret-bez-aktsiznykh-marok/",
+          "https://economist.kg/novosti/2026/12/22/naryn-gotovitsia-priniat-glavnoe-prazdnovanie-dnia-nezavisimosti-v-2027-godu/",
+          "https://economist.kg/archive/page/2/"
+        ]
+      },
+      {
+        "url": "https://economist.kg/sitemap.xml",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:46:38.750711+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://economist.kg/sitemap.xml",
+        "content_type": "text/xml; charset=utf-8",
+        "bytes": 745
+      },
+      {
+        "url": "https://economist.kg/sitemap-news/",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:46:39.777428+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://economist.kg/sitemap-news/",
+        "content_type": "text/xml; charset=utf-8",
+        "bytes": 79137
+      }
+    ],
+    "robots": {
+      "https://economist.kg": 200
+    }
+  },
+  "akchabar": {
+    "source_id": "akchabar",
+    "entries": [
+      {
+        "url": "https://www.akchabar.kg/",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:22.214451+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.akchabar.kg/",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 337535,
+        "html_links": 126,
+        "rss": [],
+        "sitemap": [
+          "https://www.akchabar.kg/sitemap.xml"
+        ],
+        "related_links": [
+          "https://www.akchabar.kg/news",
+          "https://www.akchabar.kg/news/rubl-ukrepilsya-pochti-na-064-dollar-snova-po-8745-soma-kurs-valyut-nb-kr-na-23-dekabrya-xvuhgoacdvjkobmi",
+          "https://www.akchabar.kg/news/v-kirgizstane-obsudili-rasshirenie-lgotnogo-kreditovaniya-proizvoditelej-organicheskoj-produktsii-ddksnkinoflvibjg",
+          "https://www.akchabar.kg/news/v-bishkeke-za-sutki-na-marshruty-vyshlo-na-300-avtobusov-menshe",
+          "https://www.akchabar.kg/news/v-32-selakh-kara-sujskogo-i-uzgenskogo-rajonov-uluchshat-vodosnabzhenie-i-sanitariyu-okfgzxdctwqahwnu",
+          "https://www.akchabar.kg/news/v-kirgizstane-predlozhili-uvelichit-kompensatsii-za-ushcherb-ot-stroitelstva-toktogulskoj-ges-iagbixsduayxiird",
+          "https://www.akchabar.kg/news/v-kirgizstane-khotyat-vvesti-samozapret-na-sdelki-s-nedvizhimostyu-dlya-zashchiti-ot-moshennikov-kplavotgtgsirblp",
+          "https://www.akchabar.kg/news/kirgizstan-poluchit-pervuyu-plavuchuyu-solnechnuyu-elektrostantsiyu-za-20-mln-ibzqvxiliwrectkf",
+          "https://t.me/akchabarkr"
+        ]
+      },
+      {
+        "url": "https://www.akchabar.kg/news",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:46:42.232719+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.akchabar.kg/news",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 96486,
+        "html_links": 57,
+        "rss": [],
+        "sitemap": [
+          "https://www.akchabar.kg/sitemap.xml"
+        ],
+        "related_links": [
+          "https://www.akchabar.kg/news",
+          "https://t.me/akchabarkr"
+        ]
+      },
+      {
+        "url": "https://www.akchabar.kg/sitemap.xml",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:46:44.774551+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.akchabar.kg/sitemap.xml",
+        "content_type": "application/xml",
+        "bytes": 3309
+      }
+    ],
+    "robots": {
+      "https://www.akchabar.kg": 200
+    }
+  },
+  "kaktus": {
+    "source_id": "kaktus",
+    "entries": [
+      {
+        "url": "https://kaktus.media/",
+        "access_status": "restricted",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:24.582219+06:00",
+        "limitations": [
+          "robots disallow"
+        ]
+      }
+    ],
+    "robots": {
+      "https://kaktus.media": 200
+    }
+  },
+  "kabar": {
+    "source_id": "kabar",
+    "entries": [
+      {
+        "url": "https://kabar.kg/",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:19.619320+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://kabar.kg/",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 359443,
+        "html_links": 163,
+        "rss": [
+          "https://kabar.kg/rss.xml"
+        ],
+        "sitemap": [
+          "https://kabar.kg/sitemap.xml",
+          "https://kabar.kg/news-sitemap.xml"
+        ],
+        "related_links": [
+          "https://t.me/kabarkyr/",
+          "https://kabar.kg/news/zheek-zhyjyny-sankt-peterburgda-bir-katar-dokumentterge-kol-koyuldu/",
+          "https://kabar.kg/news/kyrgyzstan-2027-zhyly-eaeb-organdaryna-tragalyk-kyla-bashtajt/",
+          "https://kabar.kg/news/sadyr-zhaparov-sankt-peterburgda-zheek-zhyjynyna-katyshuuda/",
+          "https://kabar.kg/news/apta-bashynda-kar-zhaap-tuman-tsht-lkdg-aba-yrajynyn-bozhomolu/",
+          "https://kabar.kg/news/sadyr-zhaparov-kmsh-lklrnn-liderlerinin-bejformal-zholugushuusuna-katyshty/",
+          "https://kabar.kg/news/borbor-aziya-energetikalyk-synoodo-kyshky-takystyk-kantip-chechilet/",
+          "https://kabar.kg/news/elektr-energiyasyn-kantip-saramzhalduu-pajdalanuuga-bolot/",
+          "https://kabar.kg/news/",
+          "https://kabar.kg/news/prezidenttik-shajloogo-44-mln-shajloochu-kattaldy/",
+          "https://kabar.kg/news/bishkekte-ayalyn-atyp-ltrgn-zharan-mr-boyu-erkinen-azhyratyldy11/",
+          "https://kabar.kg/news/t-ashuuda-zhol-achyk-zholdor-tynymsyz-tazalanuuda/",
+          "https://kabar.kg/news/el-ayaldamada-shbsh-kerek-bishkek-meri-avtobus-ajdoochularyna-kajryldy/",
+          "https://kabar.kg/news/sadyr-zhaparov-kyrgyzstan-eaebdin-integraciyasyn-nktrg-salym-koshuuga-dayar/",
+          "https://kabar.kg/news/sadyr-zhaparov-eaebdin-rynoktorun-keejtd-zhergilikt-ndrchlrd-korgoogo-chakyrdy/",
+          "https://kabar.kg/news/trbaev-kyzylkyyadagy-mashina-kuruu-zavodunun-ishi-menen-taanyshty/",
+          "https://kabar.kg/news/osh-shaaryn-nktr-plany-kandaj-dolboorlor-karalgan/",
+          "https://kabar.kg/news/chynbaeva-baldar-ukugun-korgoonun-zhay-bagyttaryn-atady/",
+          "https://kabar.kg/news/elektr-zharygynyn-chrlsh-tuuraluu-elge-aldyn-ala-kabarloo-sunushtaldy/",
+          "https://kabar.kg/news/shaxmat-boyuncha-prezidenttin-kubogunun-finalynyn-achylyshy-tt/",
+          "https://kabar.kg/news/erteden-tarta-okuuchular-zhana-studentter-kanikulga-chygat/",
+          "https://kabar.kg/news/eldik-kurultaj-ajtylgan-kajryluular-boyuncha-kandaj-ishter-zhrd/",
+          "https://kabar.kg/news/din-ishteri-boyuncha-agenttikte-finansylyk-myjzam-buzuular-tabyldy/",
+          "https://kabar.kg/news/asma-zholdor-turizmge-zhana-shaardyk-transportko-zhay-mmknchlk/",
+          "https://kabar.kg/news/sadyr-zhaparov-batkendegi-ipotekalyk-batirlerdin-achkychtaryn-tapshyrdy/"
+        ]
+      },
+      {
+        "url": "https://ru.kabar.kg/",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:22.381643+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://ru.kabar.kg/",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 360425,
+        "html_links": 157,
+        "rss": [
+          "https://ru.kabar.kg/rss.xml"
+        ],
+        "sitemap": [
+          "https://ru.kabar.kg/sitemap.xml",
+          "https://ru.kabar.kg/news-sitemap.xml"
+        ],
+        "related_links": [
+          "https://t.me/kniakabar/",
+          "https://ru.kabar.kg/news/sadyr-zhaparov-prizval-rasshiryat-rynki-eaes-ne-ushhemlyaya-interesy-mestnyx-proizvoditelej/",
+          "https://ru.kabar.kg/news/v-kyrgyzstane-ozhidayutsya-morozy-do-38-i-lavinnaya-opasnost/",
+          "https://ru.kabar.kg/news/sadyr-zhaparov-predlozhil-uskorit-peresechenie-vnutrennix-granic-eaes/",
+          "https://ru.kabar.kg/news/detskie-sady-v-kyrgyzstane-vremenno-izmenyat-grafik-raboty/",
+          "https://ru.kabar.kg/news/kurs-valyut-na-23-dekabrya_/",
+          "https://ru.kabar.kg/news/starye-seti-i-novye-potrebiteli-mamataliev-obyasnil-situaciyu-s-elektrichestvom/",
+          "https://ru.kabar.kg/news/pochemu-zimoj-smog-stanovitsya-osobenno-opasnym-specialisty-obyasnili-prichiny-zagryazneniya-vozduxa/",
+          "https://ru.kabar.kg/news/",
+          "https://ru.kabar.kg/news/v-bishkekskom-cirke-proxodit-novogodnij-prazdnik-dlya-detej/",
+          "https://ru.kabar.kg/news/po-itogam-inspekcii-minoborony-i-pogransluzhbe-poruchili-ustranit-vyyavlennye-nedostatki/",
+          "https://ru.kabar.kg/news/v-dzhalal-abadskoj-oblasti-rodilas-trojnya/",
+          "https://ru.kabar.kg/news/mer-bishkeka-prizval-voditelej-avtobusov-usilit-otvetstvennost-za-bezopasnost-passazhirov/",
+          "https://ru.kabar.kg/news/v-nesk-oprovergli-soobshheniya-o-platnom-povtornom-podklyuchenii-elektroschyotchikov/",
+          "https://ru.kabar.kg/news/v-kyrgyzstane-planiruyut-sozdat-mobilnye-proflicei-dlya-obucheniya-rabochim-professiyam/",
+          "https://ru.kabar.kg/news/kurort-ala-too-rezort-posetili-10-tysyach-turistov-so-dnya-otkrytiya/",
+          "https://ru.kabar.kg/news/v-kyzyl-kie-rassmatrivayut-sozdanie-industrialnogo-parka/",
+          "https://ru.kabar.kg/news/cik-prizvala-kandidatov-zaranee-provesti-platezhi-iz-izbiratelnyx-fondov/",
+          "https://ru.kabar.kg/news/mvd-kyrgyzstana-obnovilo-90-sluzhebnogo-avtoparka/",
+          "https://ru.kabar.kg/news/kyrgyzstan-i-yunisef-opredelili-prioritety-sotrudnichestva-po-zashhite-prav-detej-na-2027-god/",
+          "https://ru.kabar.kg/news/v-bishkeke-10-dnej-budut-kursirovat-besplatnye-avtobusy/",
+          "https://ru.kabar.kg/news/amangeldiev-proektirovanie-metro-v-bishkeke-nachnut-v-blizhajshee-vremya/",
+          "https://ru.kabar.kg/news/zavod-dzhunda-moderniziruyut-iz-za-ekologicheskix-problem/",
+          "https://ru.kabar.kg/news/energeticheskij-krizis-kak-reshayut-problemy-v-kazaxstane-i-uzbekistane/",
+          "https://ru.kabar.kg/news/v-bishkeke-avtobusy-besplatno-razvozyat-passazhirov-v-trex-napravleniyax/"
+        ]
+      },
+      {
+        "url": "https://kabar.kg/rss.xml",
+        "access_status": "reachable",
+        "collection_method": "rss_atom",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [
+          "2026-12-23"
+        ],
+        "content_access": "feed_only",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:26.043237+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://kabar.kg/rss.xml",
+        "content_type": "application/rss+xml; charset=utf-8",
+        "bytes": 65314,
+        "feed_items": 50
+      },
+      {
+        "url": "https://ru.kabar.kg/rss.xml",
+        "access_status": "reachable",
+        "collection_method": "rss_atom",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [
+          "2026-12-22",
+          "2026-12-23"
+        ],
+        "content_access": "feed_only",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:26.497948+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://ru.kabar.kg/rss.xml",
+        "content_type": "application/rss+xml; charset=utf-8",
+        "bytes": 65581,
+        "feed_items": 50
+      },
+      {
+        "url": "https://kabar.kg/archive/",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:46:37.116244+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://kabar.kg/archive/",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 30515,
+        "html_links": 55,
+        "rss": [
+          "https://kabar.kg/rss.xml"
+        ],
+        "sitemap": [
+          "https://kabar.kg/sitemap.xml",
+          "https://kabar.kg/news-sitemap.xml"
+        ],
+        "related_links": [
+          "https://kabar.kg/archive/#main-content",
+          "https://t.me/kabarkyr/",
+          "https://t.me/+996777193700",
+          "https://kabar.kg/news/",
+          "https://kabar.kg/archive/"
+        ]
+      },
+      {
+        "url": "https://ru.kabar.kg/archive/",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:46:39.377711+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://ru.kabar.kg/archive/",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 30040,
+        "html_links": 53,
+        "rss": [
+          "https://ru.kabar.kg/rss.xml"
+        ],
+        "sitemap": [
+          "https://ru.kabar.kg/sitemap.xml",
+          "https://ru.kabar.kg/news-sitemap.xml"
+        ],
+        "related_links": [
+          "https://ru.kabar.kg/archive/#main-content",
+          "https://t.me/kniakabar/",
+          "https://t.me/+996777193700",
+          "https://ru.kabar.kg/news/",
+          "https://ru.kabar.kg/archive/"
+        ]
+      },
+      {
+        "url": "https://en.kabar.kg/archive/",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:46:40.991689+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://en.kabar.kg/archive/",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 26371,
+        "html_links": 44,
+        "rss": [
+          "https://en.kabar.kg/rss.xml"
+        ],
+        "sitemap": [
+          "https://en.kabar.kg/sitemap.xml",
+          "https://en.kabar.kg/news-sitemap.xml"
+        ],
+        "related_links": [
+          "https://en.kabar.kg/archive/#main-content",
+          "https://en.kabar.kg/news/",
+          "https://en.kabar.kg/archive/"
+        ]
+      }
+    ],
+    "robots": {
+      "https://kabar.kg": 200,
+      "https://ru.kabar.kg": 200
+    }
+  },
+  "vesti": {
+    "source_id": "vesti",
+    "entries": [
+      {
+        "url": "https://vesti.kg/",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [
+          "22/12/2026 - 12:32",
+          "22/12/2026 - 13:04",
+          "22/12/2026 - 13:37",
+          "22/12/2026 - 14:02",
+          "22/12/2026 - 14:05",
+          "22/12/2026 - 14:32",
+          "22/12/2026 - 14:55",
+          "22/12/2026 - 15:04",
+          "22/12/2026 - 15:32",
+          "22/12/2026 - 16:02",
+          "22/12/2026 - 16:33",
+          "22/12/2026 - 16:43",
+          "22/12/2026 - 17:05",
+          "22/12/2026 - 17:29",
+          "22/12/2026 - 20:20",
+          "23/12/2026 - 08:02",
+          "23/12/2026 - 08:29",
+          "23/12/2026 - 09:04",
+          "23/12/2026 - 09:42",
+          "23/12/2026 - 10:19"
+        ],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:25.318744+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://vesti.kg/",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 164845,
+        "html_links": 88,
+        "rss": [
+          "https://vesti.kg/?format=feed",
+          "https://vesti.kg/?format=feed&type=rss",
+          "https://vesti.kg/?format=feed&type=atom"
+        ],
+        "sitemap": [
+          "https://vesti.kg/sitemapindex_xml_ru.xml",
+          "https://vesti.kg/sitemap_xml_ru_0.xml",
+          "https://vesti.kg/sitemap_xml_ru_1.xml",
+          "https://vesti.kg/sitemap_xml_ru_2.xml",
+          "https://vesti.kg/sitemapindex_xml_kg.xml",
+          "https://vesti.kg/sitemap_xml_kg_0.xml"
+        ],
+        "related_links": [
+          "https://t.me/Vesti_Kyrgyzstan"
+        ]
+      },
+      {
+        "url": "https://vesti.kg/?format=feed&type=rss",
+        "access_status": "reachable",
+        "collection_method": "rss_atom",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [
+          "2026-12-22",
+          "2026-12-23"
+        ],
+        "content_access": "feed_only",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:27.511334+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://vesti.kg/?format=feed&type=rss",
+        "content_type": "application/rss+xml; charset=utf-8",
+        "bytes": 83009,
+        "feed_items": 20
+      },
+      {
+        "url": "https://vesti.kg/?format=feed",
+        "access_status": "reachable",
+        "collection_method": "rss_atom",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [
+          "2026-12-22",
+          "2026-12-23"
+        ],
+        "content_access": "feed_only",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:28.854722+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://vesti.kg/?format=feed",
+        "content_type": "application/rss+xml; charset=utf-8",
+        "bytes": 83009,
+        "feed_items": 20
+      },
+      {
+        "url": "https://vesti.kg/sitemap_xml_ru_0.xml",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:46:39.246982+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://vesti.kg/sitemap_xml_ru_0.xml",
+        "content_type": "text/xml; charset=utf-8",
+        "bytes": 5803833
+      }
+    ],
+    "robots": {
+      "https://vesti.kg": 200
+    }
+  },
+  "vb": {
+    "source_id": "vb",
+    "entries": [
+      {
+        "url": "https://www.vb.kg/",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:27.016527+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.vb.kg/",
+        "content_type": "text/html;charset=utf-8",
+        "bytes": 85061,
+        "html_links": 125,
+        "rss": [],
+        "sitemap": [
+          "https://www.vb.kg/other/sitemap_news.php?sitemap=sitemap.xml",
+          "https://www.vb.kg/other/sitemap_news.php?sitemap=google.xml",
+          "https://www.vb.kg/other/sitemap_news.php?sitemap=sitemap.xml"
+        ],
+        "related_links": [
+          "https://t.me/news_vb_kg"
+        ]
+      },
+      {
+        "url": "https://www.vb.kg/?rss",
+        "access_status": "reachable",
+        "collection_method": "rss_atom",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [
+          "2026-12-22",
+          "2026-12-23"
+        ],
+        "content_access": "feed_only",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:30.486722+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.vb.kg/?rss",
+        "content_type": "application/rss+xml;charset=utf-8",
+        "bytes": 23767,
+        "feed_items": 30
+      }
+    ],
+    "robots": {
+      "https://www.vb.kg": 200
+    }
+  },
+  "knews": {
+    "source_id": "knews",
+    "entries": [
+      {
+        "url": "https://knews.kg/",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:25.316611+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://knews.kg/",
+        "content_type": "text/html",
+        "bytes": 285070,
+        "html_links": 61,
+        "rss": [],
+        "sitemap": [
+          "https://knews.kg/sitemap_index.xml",
+          "https://knews.kg/news-sitemap.xml"
+        ],
+        "related_links": []
+      },
+      {
+        "url": "https://knews.kg/feed",
+        "access_status": "reachable",
+        "collection_method": "rss_atom",
+        "historical_coverage": "partial",
+        "date_evidence": [
+          "2026-12-10",
+          "2026-12-11",
+          "2026-12-12",
+          "2026-12-13",
+          "2026-12-14",
+          "2026-12-15",
+          "2026-12-16",
+          "2026-12-17",
+          "2026-12-18",
+          "2026-12-19",
+          "2026-12-20",
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23"
+        ],
+        "content_access": "feed_only",
+        "sample_urls": [
+          "https://knews.kg/2026/12/17/tiktok-oshtrafovan-na-1-9-mlrd-evro-i-obyazan-prekratit-ispolzovanie-vyzyvayushhih-privykanie-funktsij/",
+          "https://knews.kg/2026/12/17/natsbank-kyrgyzstana-vystupil-s-zayavleniem-posle-vvedeniya-sanktsij-es-v-otnoshenii-mbank/",
+          "https://knews.kg/2026/12/17/v-mid-kyrgyzstana-rasskazali-ob-osvobozhdenii-kambarali-uulu-tairbek-iz-pod-strazhi-v-rossii/",
+          "https://knews.kg/2026/12/17/smi-zaderzhan-nachalnik-glavnogo-sledstvennogo-upravleniya-gknb/",
+          "https://knews.kg/2026/12/17/majrambek-zharkulov-naznachen-direktorom-gosudarstvennogo-predpriyatiya-kyrgyz-taza-suu/",
+          "https://knews.kg/2026/12/17/anthropic-obsuzhdaet-zayom-na-17-mlrd-dlya-pokupki-chipov-nvidia/",
+          "https://knews.kg/2026/12/17/arest-millionera-bekzhana-mamyta-iz-forbes-v-astane-podtverdili-ego-kompaniya-ranee-obyavlyala-ob-investitsiyah-v-stroitelstvo-neftepererabatyvayushhego-klastera-v-talasskoj-oblasti/",
+          "https://knews.kg/2026/12/17/v-chujskoj-oblasti-s-zolotodobyvayushhih-predpriyatij-vzyskan-ushherb-v-razmere-21-1-mln-somov/",
+          "https://knews.kg/2026/12/17/v-kyrgyzstane-zafiksirovali-rekordnoe-potreblenie-elektroenergii-zhitelej-prizvali-ekonomit/",
+          "https://knews.kg/2026/12/17/zhogorku-kenesh-prinyal-zakonoproekt-o-vnesenii-izmenenij-v-zakon-o-gosyazyke/",
+          "https://knews.kg/2026/12/17/mintruda-kr-430-naselennyh-punktov-poluchili-status-vysokogornyh-rasshireny-mery-sotsialnoj-podderzhki-naseleniya/",
+          "https://knews.kg/2026/12/17/sadyr-zhaparov-prinyal-ministra-inostrannyh-del-omana/",
+          "https://knews.kg/2026/12/17/zaderzhannogo-kyrgyzstantsa-po-zaprosu-tadzhikistana-v-rossii-osvobodili/",
+          "https://knews.kg/2026/12/17/tamozhenniki-vyyavili-narusheniya-pri-vvoze-iz-kitaya-tryoh-avtomobilej-mercedes-benz-vito-tourer/",
+          "https://knews.kg/2026/12/17/daniyar-amangeldiev-prinyal-uchastie-v-tseremonii-otkrytiya-solnechnoj-elektrostantsii-v-issyk-kulskoj-oblasti/",
+          "https://knews.kg/2026/12/17/svyshe-21-5-mln-rossijskih-rublej-izyato-na-granitse-kyrgyzstana-s-tadzhikistanom/"
+        ],
+        "tested_at": "2026-12-23T15:42:28.990808+06:00",
+        "limitations": [
+          "Feed timestamps require publisher verification"
+        ],
+        "status": 200,
+        "final_url": "https://knews.kg/feed/",
+        "content_type": "application/rss+xml; charset=UTF-8",
+        "bytes": 2339340,
+        "feed_items": 250
+      }
+    ],
+    "robots": {
+      "https://knews.kg": 200
+    }
+  },
+  "kloop": {
+    "source_id": "kloop",
+    "entries": [
+      {
+        "url": "https://kloop.kg/",
+        "access_status": "restricted",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:30.124971+06:00",
+        "limitations": [
+          "robots disallow"
+        ]
+      },
+      {
+        "url": "https://kloop.kg/feed",
+        "access_status": "restricted",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:32.417773+06:00",
+        "limitations": [
+          "robots disallow"
+        ]
+      }
+    ],
+    "robots": {
+      "https://kloop.kg": 200
+    }
+  },
+  "diplomat": {
+    "source_id": "diplomat",
+    "entries": [
+      {
+        "url": "https://thediplomat.com/",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:32.435773+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://thediplomat.com/",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 118009,
+        "html_links": 145,
+        "rss": [],
+        "sitemap": [
+          "https://thediplomat.com/wp-sitemap.xml"
+        ],
+        "related_links": [
+          "https://news.google.com/publications/CAAqBwgKMIaoowwwhqCyBA"
+        ]
+      }
+    ],
+    "robots": {
+      "https://thediplomat.com": 200
+    }
+  },
+  "eurasianet": {
+    "source_id": "eurasianet",
+    "entries": [
+      {
+        "url": "https://eurasianet.org/",
+        "access_status": "restricted",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:31.720895+06:00",
+        "limitations": [],
+        "status": 403,
+        "final_url": "https://eurasianet.org/",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 5975
+      },
+      {
+        "url": "https://eurasianet.org/rss.xml",
+        "access_status": "restricted",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:33.002804+06:00",
+        "limitations": [],
+        "status": 403,
+        "final_url": "https://eurasianet.org/rss.xml",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 5975
+      }
+    ],
+    "robots": {
+      "https://eurasianet.org": 200
+    }
+  },
+  "google_government": {
+    "source_id": "google_government",
+    "entries": [
+      {
+        "url": "https://news.google.com/rss/search?q=%28%22%D0%9A%D0%B0%D0%B1%D0%B8%D0%BD%D0%B5%D1%82+%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%BE%D0%B2%22+OR+%22%D0%96%D0%BE%D0%B3%D0%BE%D1%80%D0%BA%D1%83+%D0%9A%D0%B5%D0%BD%D0%B5%D1%88%22+OR+%22%D0%9F%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%22%29+%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD+after%3A2026-12-16+before%3A2026-12-19&hl=ru&gl=KG&ceid=KG%3Aru",
+        "access_status": "restricted",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:34.167464+06:00",
+        "limitations": [
+          "robots disallow"
+        ]
+      }
+    ],
+    "robots": {
+      "https://news.google.com": 200
+    }
+  },
+  "google_economics": {
+    "source_id": "google_economics",
+    "entries": [
+      {
+        "url": "https://news.google.com/rss/search?q=%28%22%D0%9C%D0%B8%D0%BD%D1%84%D0%B8%D0%BD%22+OR+%22%D0%9C%D0%B8%D0%BD%D1%8D%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC%D0%B8%D0%BA%D0%B8%22+OR+%22%D0%9D%D0%B0%D1%86%D0%B1%D0%B0%D0%BD%D0%BA%22+OR+%22%D0%9C%D0%B8%D0%BD%D1%81%D0%B5%D0%BB%D1%8C%D1%85%D0%BE%D0%B7%22+OR+%22%D0%9C%D0%B8%D0%BD%D1%86%D0%B8%D1%84%D1%80%D1%8B%22%29+%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD+after%3A2026-12-16+before%3A2026-12-19&hl=ru&gl=KG&ceid=KG%3Aru",
+        "access_status": "restricted",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:34.193583+06:00",
+        "limitations": [
+          "robots disallow"
+        ]
+      }
+    ],
+    "robots": {
+      "https://news.google.com": 200
+    }
+  },
+  "azattyk": {
+    "source_id": "azattyk",
+    "entries": [
+      {
+        "url": "https://www.azattyk.org/",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:31.716146+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.azattyk.org/",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 197783,
+        "html_links": 136,
+        "rss": [
+          "https://www.azattyk.org/api/",
+          "https://www.azattyk.org/sitemap.xml"
+        ],
+        "sitemap": [
+          "https://www.azattyk.org/sitemap.xml"
+        ],
+        "related_links": [
+          "https://www.azattyk.org/news",
+          "https://news.google.com/publications/CAAqBwgKMMH4gQIwvrcX?hl=ru& "
+        ]
+      },
+      {
+        "url": "https://www.azattyk.org/api",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:33.135401+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.azattyk.org/api",
+        "content_type": "text/plain",
+        "bytes": 11
+      },
+      {
+        "url": "https://www.azattyk.org/api/",
+        "access_status": "reachable",
+        "collection_method": "rss_atom",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [
+          "2026-12-22",
+          "2026-12-23"
+        ],
+        "content_access": "feed_only",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:34.614125+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.azattyk.org/api/",
+        "content_type": "text/xml; charset=utf-8",
+        "bytes": 32482,
+        "feed_items": 20
+      },
+      {
+        "url": "https://www.azattyk.org/sitemap.xml",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:35.633489+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://www.azattyk.org/sitemap.xml",
+        "content_type": "application/xml",
+        "bytes": 3177
+      }
+    ],
+    "robots": {
+      "https://www.azattyk.org": 200
+    }
+  },
+  "google_donors_ru": {
+    "source_id": "google_donors_ru",
+    "entries": [
+      {
+        "url": "https://news.google.com/rss/search?q=%28%22%D0%90%D0%91%D0%A0%22+OR+%22%D0%92%D1%81%D0%B5%D0%BC%D0%B8%D1%80%D0%BD%D1%8B%D0%B9+%D0%B1%D0%B0%D0%BD%D0%BA%22+OR+%22%D0%95%D0%91%D0%A0%D0%A0%22+OR+%22%D0%95%D0%B2%D1%80%D0%BE%D1%81%D0%BE%D1%8E%D0%B7%22+OR+%22%D0%9E%D0%9E%D0%9D%22+OR+%22%D0%9F%D0%A0%D0%9E%D0%9E%D0%9D%22%29+%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD+after%3A2026-12-16+before%3A2026-12-19&hl=ru&gl=KG&ceid=KG%3Aru",
+        "access_status": "restricted",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:34.587684+06:00",
+        "limitations": [
+          "robots disallow"
+        ]
+      }
+    ],
+    "robots": {
+      "https://news.google.com": 200
+    }
+  },
+  "google_donors_en": {
+    "source_id": "google_donors_en",
+    "entries": [
+      {
+        "url": "https://news.google.com/rss/search?q=%28ADB+OR+%22World+Bank%22+OR+EBRD+OR+%22European+Union%22+OR+UNDP+OR+%22United+Nations%22%29+Kyrgyzstan+after%3A2026-12-16+before%3A2026-12-19&hl=en-US&gl=US&ceid=US%3Aen",
+        "access_status": "restricted",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:35.649355+06:00",
+        "limitations": [
+          "robots disallow"
+        ]
+      }
+    ],
+    "robots": {
+      "https://news.google.com": 200
+    }
+  },
+  "google_politics_en": {
+    "source_id": "google_politics_en",
+    "entries": [
+      {
+        "url": "https://news.google.com/rss/search?q=%28Kyrgyzstan+OR+%22Kyrgyz+Republic%22%29+%28government+OR+parliament+OR+ministry+OR+donor+OR+financing%29+after%3A2026-12-16+before%3A2026-12-19&hl=en-US&gl=US&ceid=US%3Aen",
+        "access_status": "restricted",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:36.704651+06:00",
+        "limitations": [
+          "robots disallow"
+        ]
+      }
+    ],
+    "robots": {
+      "https://news.google.com": 200
+    }
+  },
+  "usaid": {
+    "source_id": "usaid",
+    "entries": [
+      {
+        "url": "https://2017-2020.usaid.gov/kyrgyz-republic",
+        "access_status": "unreachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:13.356500+06:00",
+        "limitations": [
+          "_ssl.c:983: The handshake operation timed out"
+        ]
+      },
+      {
+        "url": "https://kg.usembassy.gov/news/",
+        "access_status": "unreachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [],
+        "content_access": "unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:37.361080+06:00",
+        "limitations": [
+          "robots HTTP 403"
+        ]
+      }
+    ],
+    "robots": {
+      "https://kg.usembassy.gov": 403
+    }
+  },
+  "telegram_president": {
+    "source_id": "telegram_president",
+    "entries": [],
+    "robots": {},
+    "limitations": [
+      "No channel handle found on successfully fetched publisher pages"
+    ]
+  },
+  "telegram_cabinet": {
+    "source_id": "telegram_cabinet",
+    "entries": [],
+    "robots": {},
+    "limitations": [
+      "No channel handle found on successfully fetched publisher pages"
+    ]
+  },
+  "telegram_parliament": {
+    "source_id": "telegram_parliament",
+    "entries": [],
+    "robots": {},
+    "limitations": [
+      "No channel handle found on successfully fetched publisher pages"
+    ]
+  },
+  "telegram_finance": {
+    "source_id": "telegram_finance",
+    "entries": [],
+    "robots": {},
+    "limitations": [
+      "No channel handle found on successfully fetched publisher pages"
+    ]
+  },
+  "telegram_economy": {
+    "source_id": "telegram_economy",
+    "entries": [],
+    "robots": {},
+    "limitations": [
+      "No channel handle found on successfully fetched publisher pages"
+    ]
+  },
+  "telegram_news24": {
+    "source_id": "telegram_news24",
+    "entries": [
+      {
+        "url": "https://t.me/s/news24kg",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [
+          "2026-12-23T04:40:39+00:00",
+          "2026-12-23T04:44:28+00:00",
+          "2026-12-23T05:09:11+00:00",
+          "2026-12-23T05:36:02+00:00",
+          "2026-12-23T05:55:12+00:00",
+          "2026-12-23T06:05:20+00:00",
+          "2026-12-23T06:08:17+00:00",
+          "2026-12-23T07:00:40+00:00",
+          "2026-12-23T08:12:19+00:00",
+          "2026-12-23T08:21:04+00:00",
+          "2026-12-23T08:26:49+00:00",
+          "2026-12-23T08:51:56+00:00",
+          "2026-12-23T09:11:02+00:00",
+          "2026-12-23T09:22:37+00:00",
+          "2026-12-23T09:24:38+00:00",
+          "2026-12-23T09:35:28+00:00"
+        ],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:40.039543+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://t.me/s/news24kg",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 122665,
+        "html_links": 38,
+        "rss": [],
+        "sitemap": [],
+        "related_links": [
+          "https://t.me/s/news24kg",
+          "https://t.me/news24kg",
+          "https://t.me/s/news24kg?before=53219",
+          "https://t.me/news24kg/53219",
+          "https://t.me/bishkekteploenergo",
+          "https://t.me/news24kg/53220",
+          "https://t.me/news24kg/53221",
+          "https://t.me/news24kg/53222",
+          "https://t.me/news24kg/53223",
+          "https://t.me/news24kg/53224",
+          "https://t.me/news24kg/53225",
+          "https://t.me/news24kg/53226",
+          "https://t.me/news24kg/53228",
+          "https://t.me/news24kg/53229",
+          "https://t.me/news24kg/53230",
+          "https://t.me/news24kg/53231",
+          "https://t.me/s/news24kg?q=%23%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81",
+          "https://t.me/news24kg/53235",
+          "https://t.me/news24kg/53236",
+          "https://t.me/news24kg/53237?single",
+          "https://t.me/news24kg/53238?single",
+          "https://t.me/news24kg/53239?single",
+          "https://t.me/news24kg/53237",
+          "https://t.me/news24kg/53240?single",
+          "https://t.me/news24kg/53241?single"
+        ]
+      }
+    ],
+    "robots": {
+      "https://t.me": 404
+    },
+    "historical_check": {
+      "pages": 10,
+      "min_date": "2026-12-16",
+      "max_date": "2026-12-23",
+      "target_message_urls": [
+        "https://t.me/news24kg/53071",
+        "https://t.me/news24kg/53072",
+        "https://t.me/news24kg/53073",
+        "https://t.me/news24kg/53074",
+        "https://t.me/news24kg/53075",
+        "https://t.me/news24kg/53076",
+        "https://t.me/news24kg/53077",
+        "https://t.me/news24kg/53078",
+        "https://t.me/news24kg/53079",
+        "https://t.me/news24kg/53080",
+        "https://t.me/news24kg/53081",
+        "https://t.me/news24kg/53085",
+        "https://t.me/news24kg/53086",
+        "https://t.me/news24kg/53087",
+        "https://t.me/news24kg/53088",
+        "https://t.me/news24kg/53089",
+        "https://t.me/news24kg/53059",
+        "https://t.me/news24kg/53060",
+        "https://t.me/news24kg/53062",
+        "https://t.me/news24kg/53063",
+        "https://t.me/news24kg/53064",
+        "https://t.me/news24kg/53065",
+        "https://t.me/news24kg/53066",
+        "https://t.me/news24kg/53067",
+        "https://t.me/news24kg/53068",
+        "https://t.me/news24kg/53069",
+        "https://t.me/news24kg/53070"
+      ],
+      "limitation": "Public post links only; publisher article identities and publication dates require separate verification"
+    }
+  },
+  "telegram_akipress": {
+    "source_id": "telegram_akipress",
+    "entries": [
+      {
+        "url": "https://t.me/s/akipress",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [
+          "2026-12-23T03:14:28+00:00",
+          "2026-12-23T03:39:24+00:00",
+          "2026-12-23T03:57:33+00:00",
+          "2026-12-23T04:23:50+00:00",
+          "2026-12-23T04:31:01+00:00",
+          "2026-12-23T05:01:25+00:00",
+          "2026-12-23T05:15:03+00:00",
+          "2026-12-23T05:19:51+00:00",
+          "2026-12-23T05:30:01+00:00",
+          "2026-12-23T05:40:01+00:00",
+          "2026-12-23T05:52:48+00:00",
+          "2026-12-23T06:03:02+00:00",
+          "2026-12-23T06:50:21+00:00",
+          "2026-12-23T07:00:34+00:00",
+          "2026-12-23T07:16:11+00:00",
+          "2026-12-23T08:04:32+00:00",
+          "2026-12-23T08:49:01+00:00",
+          "2026-12-23T08:57:07+00:00",
+          "2026-12-23T09:26:33+00:00",
+          "2026-12-23T09:33:28+00:00"
+        ],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:41.768999+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://t.me/s/akipress",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 134086,
+        "html_links": 70,
+        "rss": [],
+        "sitemap": [],
+        "related_links": [
+          "https://t.me/s/akipress",
+          "https://t.me/akipress",
+          "https://t.me/akipress_chat",
+          "https://t.me/s/akipress?before=48808",
+          "https://t.me/akipress/48808",
+          "https://t.me/akipress/48809",
+          "https://t.me/akipress/48810",
+          "https://t.me/akipress/48811",
+          "https://t.me/akipress/48812",
+          "https://t.me/akipress/48813",
+          "https://t.me/akipress/48814",
+          "https://t.me/akipress/48815",
+          "https://t.me/akipress/48816",
+          "https://t.me/akipress/48817",
+          "https://t.me/akipress/48818",
+          "https://t.me/akipress/48819",
+          "https://t.me/akipress/48820",
+          "https://t.me/akipress/48821",
+          "https://t.me/akipress/48822",
+          "https://t.me/svodka_akipress",
+          "https://t.me/akipress/48823",
+          "https://t.me/akipress/48824",
+          "https://t.me/akipress/48825",
+          "https://t.me/akipress/48826",
+          "https://t.me/akipress/48827"
+        ]
+      }
+    ],
+    "robots": {
+      "https://t.me": 404
+    },
+    "historical_check": {
+      "pages": 12,
+      "min_date": "2026-12-16",
+      "max_date": "2026-12-23",
+      "target_message_urls": [
+        "https://t.me/akipress/48596",
+        "https://t.me/akipress/48597",
+        "https://t.me/akipress/48598",
+        "https://t.me/akipress/48599",
+        "https://t.me/akipress/48600",
+        "https://t.me/akipress/48602",
+        "https://t.me/akipress/48603",
+        "https://t.me/akipress/48604",
+        "https://t.me/akipress/48606",
+        "https://t.me/akipress/48607",
+        "https://t.me/akipress/48608",
+        "https://t.me/akipress/48609",
+        "https://t.me/akipress/48610",
+        "https://t.me/akipress/48611",
+        "https://t.me/akipress/48612",
+        "https://t.me/akipress/48579",
+        "https://t.me/akipress/48580",
+        "https://t.me/akipress/48581",
+        "https://t.me/akipress/48582",
+        "https://t.me/akipress/48583",
+        "https://t.me/akipress/48584",
+        "https://t.me/akipress/48585",
+        "https://t.me/akipress/48586",
+        "https://t.me/akipress/48587",
+        "https://t.me/akipress/48588",
+        "https://t.me/akipress/48589",
+        "https://t.me/akipress/48590",
+        "https://t.me/akipress/48591",
+        "https://t.me/akipress/48592",
+        "https://t.me/akipress/48593",
+        "https://t.me/akipress/48594",
+        "https://t.me/akipress/48595"
+      ],
+      "limitation": "Public post links only; publisher article identities and publication dates require separate verification"
+    }
+  },
+  "telegram_economist": {
+    "source_id": "telegram_economist",
+    "entries": [
+      {
+        "url": "https://t.me/s/economist_kg",
+        "access_status": "reachable",
+        "collection_method": "httpx",
+        "historical_coverage": "date_unverified",
+        "date_evidence": [
+          "2026-12-23T05:38:23+00:00",
+          "2026-12-23T05:43:15+00:00",
+          "2026-12-23T05:53:15+00:00",
+          "2026-12-23T05:58:17+00:00",
+          "2026-12-23T06:08:16+00:00",
+          "2026-12-23T06:13:17+00:00",
+          "2026-12-23T06:23:16+00:00",
+          "2026-12-23T06:28:19+00:00",
+          "2026-12-23T06:38:20+00:00",
+          "2026-12-23T06:48:18+00:00",
+          "2026-12-23T06:53:20+00:00",
+          "2026-12-23T07:03:21+00:00",
+          "2026-12-23T07:13:18+00:00",
+          "2026-12-23T07:23:20+00:00",
+          "2026-12-23T07:38:19+00:00",
+          "2026-12-23T08:28:18+00:00",
+          "2026-12-23T08:43:21+00:00",
+          "2026-12-23T09:03:19+00:00",
+          "2026-12-23T09:18:17+00:00",
+          "2026-12-23T09:38:18+00:00"
+        ],
+        "content_access": "html_unverified",
+        "sample_urls": [],
+        "tested_at": "2026-12-23T15:42:44.567555+06:00",
+        "limitations": [],
+        "status": 200,
+        "final_url": "https://t.me/s/economist_kg",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 124570,
+        "html_links": 69,
+        "rss": [],
+        "sitemap": [],
+        "related_links": [
+          "https://t.me/s/economist_kg",
+          "https://t.me/economist_kg",
+          "https://t.me/s/economist_kg?before=63555",
+          "https://t.me/economist_kg/63555",
+          "https://t.me/economist_kg/63556",
+          "https://t.me/economist_kg/63557",
+          "https://t.me/economist_kg/63558",
+          "https://t.me/economist_kg/63559",
+          "https://t.me/economist_kg/63560",
+          "https://t.me/economist_kg/63561",
+          "https://t.me/economist_kg/63562",
+          "https://t.me/economist_kg/63563",
+          "https://t.me/economist_kg/63564",
+          "https://t.me/economist_kg/63565",
+          "https://economist.kg/novosti/2026/12/23/v-zhilom-dome-v-manase-nashli-5-810-pachek-sigaret-bez-aktsiznykh-marok/",
+          "https://economist.kg/novosti/2026/12/23/v-zhilom-dome-v-manase-nashli-5-810-pachek-sigaret-bez-aktsiznykh-marok",
+          "https://t.me/economist_kg/63566",
+          "https://t.me/economist_kg/63567",
+          "https://economist.kg/novosti/2026/12/23/kyrgyzstan-i-kazakhstan-obsudili-upravlenie-vodnymi-resursami-v-2027-godu/",
+          "https://economist.kg/novosti/2026/12/23/kyrgyzstan-i-kazakhstan-obsudili-upravlenie-vodnymi-resursami-v-2027-godu",
+          "https://t.me/economist_kg/63568",
+          "https://t.me/economist_kg/63569",
+          "https://t.me/economist_kg/63570",
+          "https://t.me/economist_kg/63571",
+          "https://t.me/economist_kg/63572"
+        ]
+      }
+    ],
+    "robots": {
+      "https://t.me": 404
+    },
+    "historical_check": {
+      "pages": 12,
+      "min_date": "2026-12-17",
+      "max_date": "2026-12-23",
+      "target_message_urls": [
+        "https://t.me/economist_kg/63332",
+        "https://t.me/economist_kg/63333",
+        "https://t.me/economist_kg/63334",
+        "https://t.me/economist_kg/63335",
+        "https://t.me/economist_kg/63336",
+        "https://t.me/economist_kg/63337",
+        "https://t.me/economist_kg/63338",
+        "https://t.me/economist_kg/63339",
+        "https://t.me/economist_kg/63340",
+        "https://t.me/economist_kg/63341",
+        "https://t.me/economist_kg/63342",
+        "https://t.me/economist_kg/63343",
+        "https://t.me/economist_kg/63344",
+        "https://t.me/economist_kg/63345",
+        "https://t.me/economist_kg/63346"
+      ],
+      "limitation": "Public post links only; publisher article identities and publication dates require separate verification"
+    }
+  },
+  "telegram_kaktus": {
+    "source_id": "telegram_kaktus",
+    "entries": [],
+    "robots": {},
+    "limitations": [
+      "No channel handle found on successfully fetched publisher pages"
+    ]
+  }
+}

@@ -1,0 +1,880 @@
+[
+  {
+    "source_id": "economy",
+    "publisher": "Ministry of Economy and Commerce",
+    "tier": 1,
+    "source_type": "government",
+    "languages": [
+      "ru",
+      "kg",
+      "en"
+    ],
+    "urls": [
+      "https://egov.kg/ru/ministry/economy/news",
+      "https://mineconom.gov.kg/",
+      "https://egov.kg/en/ministry/economy"
+    ],
+    "allowed_hosts": [
+      "egov.kg",
+      "mineconom.gov.kg"
+    ]
+  },
+  {
+    "source_id": "finance",
+    "publisher": "Ministry of Finance",
+    "tier": 1,
+    "source_type": "government",
+    "languages": [
+      "ru",
+      "kg"
+    ],
+    "urls": [
+      "https://egov.kg/ru/ministry/finance/news",
+      "https://minfin.kg/"
+    ],
+    "allowed_hosts": [
+      "egov.kg",
+      "minfin.kg"
+    ]
+  },
+  {
+    "source_id": "digital",
+    "publisher": "Ministry of Digital Development and Innovative Technologies",
+    "tier": 1,
+    "source_type": "government",
+    "languages": [
+      "ru",
+      "kg"
+    ],
+    "urls": [
+      "https://egov.kg/ru/ministry/digital/news",
+      "https://digital.gov.kg/",
+      "https://digital.gov.kg/novosti/"
+    ],
+    "allowed_hosts": [
+      "digital.gov.kg",
+      "egov.kg"
+    ]
+  },
+  {
+    "source_id": "agriculture",
+    "publisher": "Ministry of Water Resources, Agriculture and Processing Industry",
+    "tier": 1,
+    "source_type": "government",
+    "languages": [
+      "ru",
+      "kg"
+    ],
+    "urls": [
+      "https://egov.kg/ru/ministry/agriculture/news",
+      "https://agro.gov.kg/"
+    ],
+    "allowed_hosts": [
+      "agro.gov.kg",
+      "egov.kg"
+    ]
+  },
+  {
+    "source_id": "nbkr",
+    "publisher": "National Bank of the Kyrgyz Republic",
+    "tier": 1,
+    "source_type": "government",
+    "languages": [
+      "ru",
+      "kg",
+      "en"
+    ],
+    "urls": [
+      "https://www.nbkr.kg/all_news.jsp?lang=RUS&news_type=news-main",
+      "https://www.nbkr.kg/index.jsp?lang=RUS",
+      "https://www.nbkr.kg/index.jsp?lang=ENG",
+      "https://www.nbkr.kg/all_news.jsp?news_type=news-main&lang=RUS",
+      "https://www.nbkr.kg/all_news.jsp?news_type=news-main&lang=ENG",
+      "https://www.nbkr.kg/all_news.jsp?news_type=news-main&lang=KGZ",
+      "https://www.nbkr.kg/all_news.jsp?news_type=news-fin&lang=RUS",
+      "https://www.nbkr.kg/all_news.jsp?news_type=news-fin&lang=ENG",
+      "https://www.nbkr.kg/all_news.jsp?news_type=news-fin&lang=KGZ",
+      "https://www.nbkr.kg/index1.jsp?item=141&lang=RUS",
+      "https://www.nbkr.kg/index1.jsp?item=141&lang=ENG",
+      "https://www.nbkr.kg/index1.jsp?item=141&lang=KGZ",
+      "https://www.nbkr.kg/index1.jsp?item=2546&lang=RUS",
+      "https://www.nbkr.kg/index1.jsp?item=2546&lang=ENG",
+      "https://www.nbkr.kg/index1.jsp?item=2546&lang=KGZ"
+    ],
+    "allowed_hosts": [
+      "www.nbkr.kg"
+    ]
+  },
+  {
+    "source_id": "cabinet",
+    "publisher": "Cabinet of Ministers",
+    "tier": 1,
+    "source_type": "government",
+    "languages": [
+      "ru",
+      "kg",
+      "en"
+    ],
+    "urls": [
+      "https://www.gov.kg/ru/post/all",
+      "https://www.gov.kg/ru",
+      "https://www.gov.kg/en",
+      "https://www.gov.kg/",
+      "https://www.gov.kg/ky/post/all",
+      "https://www.gov.kg/en/post/all"
+    ],
+    "allowed_hosts": [
+      "www.gov.kg"
+    ]
+  },
+  {
+    "source_id": "parliament",
+    "publisher": "Parliament (Jogorku Kenesh)",
+    "tier": 1,
+    "source_type": "government",
+    "languages": [
+      "ru",
+      "kg"
+    ],
+    "urls": [
+      "https://kenesh.kg/ru/posts/news",
+      "https://kenesh.kg/",
+      "https://kenesh.kg/ru/posts"
+    ],
+    "allowed_hosts": [
+      "kenesh.kg"
+    ]
+  },
+  {
+    "source_id": "president",
+    "publisher": "President of the Kyrgyz Republic",
+    "tier": 1,
+    "source_type": "government",
+    "languages": [
+      "ru",
+      "kg",
+      "en"
+    ],
+    "urls": [
+      "https://president.kg/ru/sobytiya",
+      "https://president.kg/"
+    ],
+    "allowed_hosts": [
+      "president.kg"
+    ]
+  },
+  {
+    "source_id": "adb",
+    "publisher": "Asian Development Bank",
+    "tier": 2,
+    "source_type": "ifi",
+    "languages": [
+      "en"
+    ],
+    "urls": [
+      "https://www.adb.org/where-we-work/kyrgyz-republic"
+    ],
+    "allowed_hosts": [
+      "www.adb.org"
+    ]
+  },
+  {
+    "source_id": "world_bank",
+    "publisher": "World Bank Group",
+    "tier": 2,
+    "source_type": "ifi",
+    "languages": [
+      "en",
+      "ru"
+    ],
+    "urls": [
+      "https://www.worldbank.org/ext/en/country/kyrgyzrepublic"
+    ],
+    "allowed_hosts": [
+      "www.worldbank.org"
+    ]
+  },
+  {
+    "source_id": "ebrd",
+    "publisher": "EBRD",
+    "tier": 2,
+    "source_type": "ifi",
+    "languages": [
+      "en"
+    ],
+    "urls": [
+      "https://www.ebrd.com/home/what-we-do/where-we-invest/kyrgyz-republic.html"
+    ],
+    "allowed_hosts": [
+      "www.ebrd.com"
+    ]
+  },
+  {
+    "source_id": "edb",
+    "publisher": "Eurasian Development Bank",
+    "tier": 2,
+    "source_type": "ifi",
+    "languages": [
+      "en",
+      "ru"
+    ],
+    "urls": [
+      "https://www.eabr.org/en/about/country/kyrgyzstan/strategy/"
+    ],
+    "allowed_hosts": [
+      "www.eabr.org"
+    ]
+  },
+  {
+    "source_id": "gcf",
+    "publisher": "Green Climate Fund",
+    "tier": 2,
+    "source_type": "ifi",
+    "languages": [
+      "en"
+    ],
+    "urls": [
+      "https://www.greenclimate.fund/countries/kyrgyzstan"
+    ],
+    "allowed_hosts": [
+      "www.greenclimate.fund"
+    ]
+  },
+  {
+    "source_id": "ifad",
+    "publisher": "IFAD",
+    "tier": 2,
+    "source_type": "ifi",
+    "languages": [
+      "en"
+    ],
+    "urls": [
+      "https://www.ifad.org/en/w/countries/kyrgyzstan"
+    ],
+    "allowed_hosts": [
+      "www.ifad.org"
+    ]
+  },
+  {
+    "source_id": "unct",
+    "publisher": "United Nations in the Kyrgyz Republic",
+    "tier": 2,
+    "source_type": "un",
+    "languages": [
+      "en",
+      "ru"
+    ],
+    "urls": [
+      "https://kyrgyzstan.un.org/en",
+      "https://kyrgyzstan.un.org/ru",
+      "https://kyrgyzstan.un.org/en/stories",
+      "https://kyrgyzstan.un.org/ru/stories"
+    ],
+    "allowed_hosts": [
+      "kyrgyzstan.un.org"
+    ]
+  },
+  {
+    "source_id": "undp",
+    "publisher": "UNDP Kyrgyzstan",
+    "tier": 2,
+    "source_type": "un",
+    "languages": [
+      "en",
+      "ru"
+    ],
+    "urls": [
+      "https://www.undp.org/kyrgyzstan",
+      "https://www.undp.org/kyrgyzstan/press-releases"
+    ],
+    "allowed_hosts": [
+      "www.undp.org"
+    ]
+  },
+  {
+    "source_id": "eeas",
+    "publisher": "EU Delegation / EEAS",
+    "tier": 2,
+    "source_type": "donor",
+    "languages": [
+      "en",
+      "ru"
+    ],
+    "urls": [
+      "https://www.eeas.europa.eu/delegations/kyrgyz-republic_en"
+    ],
+    "allowed_hosts": [
+      "www.eeas.europa.eu"
+    ]
+  },
+  {
+    "source_id": "swiss",
+    "publisher": "Swiss SDC / SECO",
+    "tier": 2,
+    "source_type": "donor",
+    "languages": [
+      "en",
+      "ru"
+    ],
+    "urls": [
+      "https://www.schweiz-kirgisistan.eda.admin.ch/en/cooperation-programme-ic",
+      "https://www.schweiz-kirgisistan.eda.admin.ch/en/welcome"
+    ],
+    "allowed_hosts": [
+      "www.schweiz-kirgisistan.eda.admin.ch"
+    ]
+  },
+  {
+    "source_id": "germany",
+    "publisher": "Germany BMZ / GIZ",
+    "tier": 2,
+    "source_type": "donor",
+    "languages": [
+      "en",
+      "de"
+    ],
+    "urls": [
+      "https://www.giz.de/en/regions/asia/kyrgyzstan",
+      "https://www.bmz.de/en"
+    ],
+    "allowed_hosts": [
+      "www.bmz.de",
+      "www.giz.de"
+    ]
+  },
+  {
+    "source_id": "jica",
+    "publisher": "JICA",
+    "tier": 2,
+    "source_type": "donor",
+    "languages": [
+      "en"
+    ],
+    "urls": [
+      "https://www.jica.go.jp/english/overseas/kyrgyz/office/index.html"
+    ],
+    "allowed_hosts": [
+      "www.jica.go.jp"
+    ]
+  },
+  {
+    "source_id": "koica",
+    "publisher": "KOICA",
+    "tier": 2,
+    "source_type": "donor",
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "urls": [
+      "https://koica.go.kr/koica_kr/863/subview.do"
+    ],
+    "allowed_hosts": [
+      "koica.go.kr"
+    ]
+  },
+  {
+    "source_id": "uk",
+    "publisher": "UK FCDO",
+    "tier": 2,
+    "source_type": "donor",
+    "languages": [
+      "en",
+      "ru"
+    ],
+    "urls": [
+      "https://www.gov.uk/world/news-and-events-kyrgyzstan",
+      "https://www.gov.uk/world/kyrgyzstan/news.ru"
+    ],
+    "allowed_hosts": [
+      "www.gov.uk"
+    ]
+  },
+  {
+    "source_id": "norway",
+    "publisher": "Norway",
+    "tier": 2,
+    "source_type": "donor",
+    "languages": [
+      "en"
+    ],
+    "urls": [
+      "https://www.norway.no/en/"
+    ],
+    "allowed_hosts": [
+      "www.norway.no"
+    ]
+  },
+  {
+    "source_id": "usaid",
+    "publisher": "USAID",
+    "tier": 2,
+    "source_type": "donor",
+    "languages": [
+      "en"
+    ],
+    "urls": [
+      "https://2017-2020.usaid.gov/kyrgyz-republic",
+      "https://kg.usembassy.gov/news/"
+    ],
+    "allowed_hosts": [
+      "2017-2020.usaid.gov",
+      "kg.usembassy.gov"
+    ]
+  },
+  {
+    "source_id": "news24",
+    "publisher": "24.kg",
+    "tier": 3,
+    "source_type": "media",
+    "languages": [
+      "ru",
+      "en"
+    ],
+    "urls": [
+      "https://24.kg/",
+      "https://24.kg/english/"
+    ],
+    "allowed_hosts": [
+      "24.kg"
+    ]
+  },
+  {
+    "source_id": "akipress",
+    "publisher": "AKIpress",
+    "tier": 3,
+    "source_type": "media",
+    "languages": [
+      "ru",
+      "en"
+    ],
+    "urls": [
+      "https://akipress.org/",
+      "https://kg.akipress.org/"
+    ],
+    "allowed_hosts": [
+      "akipress.org",
+      "kg.akipress.org"
+    ]
+  },
+  {
+    "source_id": "tazabek",
+    "publisher": "Tazabek",
+    "tier": 3,
+    "source_type": "media",
+    "languages": [
+      "ru"
+    ],
+    "urls": [
+      "https://www.tazabek.kg/"
+    ],
+    "allowed_hosts": [
+      "www.tazabek.kg"
+    ]
+  },
+  {
+    "source_id": "kabar",
+    "publisher": "Kabar",
+    "tier": 3,
+    "source_type": "media",
+    "languages": [
+      "kg",
+      "ru",
+      "en"
+    ],
+    "urls": [
+      "https://kabar.kg/",
+      "https://ru.kabar.kg/"
+    ],
+    "allowed_hosts": [
+      "kabar.kg",
+      "ru.kabar.kg"
+    ]
+  },
+  {
+    "source_id": "economist",
+    "publisher": "Economist.kg",
+    "tier": 3,
+    "source_type": "media",
+    "languages": [
+      "ru"
+    ],
+    "urls": [
+      "https://economist.kg/"
+    ],
+    "allowed_hosts": [
+      "economist.kg"
+    ]
+  },
+  {
+    "source_id": "akchabar",
+    "publisher": "Akchabar",
+    "tier": 3,
+    "source_type": "media",
+    "languages": [
+      "ru",
+      "kg"
+    ],
+    "urls": [
+      "https://www.akchabar.kg/"
+    ],
+    "allowed_hosts": [
+      "www.akchabar.kg"
+    ]
+  },
+  {
+    "source_id": "kaktus",
+    "publisher": "Kaktus Media",
+    "tier": 3,
+    "source_type": "media",
+    "languages": [
+      "ru"
+    ],
+    "urls": [
+      "https://kaktus.media/"
+    ],
+    "allowed_hosts": [
+      "kaktus.media"
+    ]
+  },
+  {
+    "source_id": "knews",
+    "publisher": "K-News",
+    "tier": 3,
+    "source_type": "media",
+    "languages": [
+      "ru"
+    ],
+    "urls": [
+      "https://knews.kg/",
+      "https://knews.kg/feed"
+    ],
+    "allowed_hosts": [
+      "knews.kg"
+    ]
+  },
+  {
+    "source_id": "vesti",
+    "publisher": "Vesti.kg",
+    "tier": 3,
+    "source_type": "media",
+    "languages": [
+      "ru"
+    ],
+    "urls": [
+      "https://vesti.kg/",
+      "https://vesti.kg/?format=feed&type=rss"
+    ],
+    "allowed_hosts": [
+      "vesti.kg"
+    ]
+  },
+  {
+    "source_id": "vb",
+    "publisher": "Vecherniy Bishkek",
+    "tier": 3,
+    "source_type": "media",
+    "languages": [
+      "ru"
+    ],
+    "urls": [
+      "https://www.vb.kg/",
+      "https://www.vb.kg/?rss"
+    ],
+    "allowed_hosts": [
+      "www.vb.kg"
+    ]
+  },
+  {
+    "source_id": "kloop",
+    "publisher": "Kloop",
+    "tier": 3,
+    "source_type": "media",
+    "languages": [
+      "ru",
+      "kg"
+    ],
+    "urls": [
+      "https://kloop.kg/",
+      "https://kloop.kg/feed"
+    ],
+    "allowed_hosts": [
+      "kloop.kg"
+    ]
+  },
+  {
+    "source_id": "azattyk",
+    "publisher": "Azattyk",
+    "tier": 3,
+    "source_type": "media",
+    "languages": [
+      "kg",
+      "ru"
+    ],
+    "urls": [
+      "https://www.azattyk.org/",
+      "https://www.azattyk.org/api"
+    ],
+    "allowed_hosts": [
+      "www.azattyk.org"
+    ]
+  },
+  {
+    "source_id": "eurasianet",
+    "publisher": "Eurasianet",
+    "tier": 3,
+    "source_type": "media",
+    "languages": [
+      "en",
+      "ru"
+    ],
+    "urls": [
+      "https://eurasianet.org/",
+      "https://eurasianet.org/rss.xml"
+    ],
+    "allowed_hosts": [
+      "eurasianet.org"
+    ]
+  },
+  {
+    "source_id": "diplomat",
+    "publisher": "The Diplomat",
+    "tier": 3,
+    "source_type": "media",
+    "languages": [
+      "en"
+    ],
+    "urls": [
+      "https://thediplomat.com/"
+    ],
+    "allowed_hosts": [
+      "thediplomat.com"
+    ]
+  },
+  {
+    "source_id": "google_government",
+    "publisher": "Google News discovery",
+    "tier": 4,
+    "source_type": "search",
+    "languages": [
+      "ru"
+    ],
+    "allowed_hosts": [
+      "news.google.com"
+    ],
+    "query": "(\"Кабинет министров\" OR \"Жогорку Кенеш\" OR \"Президент\") Кыргызстан",
+    "parameters": {
+      "hl": "ru",
+      "gl": "KG",
+      "ceid": "KG:ru"
+    }
+  },
+  {
+    "source_id": "google_economics",
+    "publisher": "Google News discovery",
+    "tier": 4,
+    "source_type": "search",
+    "languages": [
+      "ru"
+    ],
+    "allowed_hosts": [
+      "news.google.com"
+    ],
+    "query": "(\"Минфин\" OR \"Минэкономики\" OR \"Нацбанк\" OR \"Минсельхоз\" OR \"Минцифры\") Кыргызстан",
+    "parameters": {
+      "hl": "ru",
+      "gl": "KG",
+      "ceid": "KG:ru"
+    }
+  },
+  {
+    "source_id": "google_donors_ru",
+    "publisher": "Google News discovery",
+    "tier": 4,
+    "source_type": "search",
+    "languages": [
+      "ru"
+    ],
+    "allowed_hosts": [
+      "news.google.com"
+    ],
+    "query": "(\"АБР\" OR \"Всемирный банк\" OR \"ЕБРР\" OR \"Евросоюз\" OR \"ООН\" OR \"ПРООН\") Кыргызстан",
+    "parameters": {
+      "hl": "ru",
+      "gl": "KG",
+      "ceid": "KG:ru"
+    }
+  },
+  {
+    "source_id": "google_donors_en",
+    "publisher": "Google News discovery",
+    "tier": 4,
+    "source_type": "search",
+    "languages": [
+      "en"
+    ],
+    "allowed_hosts": [
+      "news.google.com"
+    ],
+    "query": "(ADB OR \"World Bank\" OR EBRD OR \"European Union\" OR UNDP OR \"United Nations\") Kyrgyzstan",
+    "parameters": {
+      "hl": "en-US",
+      "gl": "US",
+      "ceid": "US:en"
+    }
+  },
+  {
+    "source_id": "google_politics_en",
+    "publisher": "Google News discovery",
+    "tier": 4,
+    "source_type": "search",
+    "languages": [
+      "en"
+    ],
+    "allowed_hosts": [
+      "news.google.com"
+    ],
+    "query": "(Kyrgyzstan OR \"Kyrgyz Republic\") (government OR parliament OR ministry OR donor OR financing)",
+    "parameters": {
+      "hl": "en-US",
+      "gl": "US",
+      "ceid": "US:en"
+    }
+  },
+  {
+    "source_id": "telegram_president",
+    "publisher": "President of the Kyrgyz Republic",
+    "tier": 4,
+    "source_type": "telegram",
+    "languages": [
+      "ru",
+      "kg",
+      "en"
+    ],
+    "urls": [],
+    "allowed_hosts": [
+      "t.me"
+    ],
+    "publisher_source": "president"
+  },
+  {
+    "source_id": "telegram_cabinet",
+    "publisher": "Cabinet of Ministers",
+    "tier": 4,
+    "source_type": "telegram",
+    "languages": [
+      "ru",
+      "kg",
+      "en"
+    ],
+    "urls": [],
+    "allowed_hosts": [
+      "t.me"
+    ],
+    "publisher_source": "cabinet"
+  },
+  {
+    "source_id": "telegram_parliament",
+    "publisher": "Parliament (Jogorku Kenesh)",
+    "tier": 4,
+    "source_type": "telegram",
+    "languages": [
+      "ru",
+      "kg"
+    ],
+    "urls": [],
+    "allowed_hosts": [
+      "t.me"
+    ],
+    "publisher_source": "parliament"
+  },
+  {
+    "source_id": "telegram_finance",
+    "publisher": "Ministry of Finance",
+    "tier": 4,
+    "source_type": "telegram",
+    "languages": [
+      "ru",
+      "kg"
+    ],
+    "urls": [],
+    "allowed_hosts": [
+      "t.me"
+    ],
+    "publisher_source": "finance"
+  },
+  {
+    "source_id": "telegram_economy",
+    "publisher": "Ministry of Economy and Commerce",
+    "tier": 4,
+    "source_type": "telegram",
+    "languages": [
+      "ru",
+      "kg",
+      "en"
+    ],
+    "urls": [],
+    "allowed_hosts": [
+      "t.me"
+    ],
+    "publisher_source": "economy"
+  },
+  {
+    "source_id": "telegram_news24",
+    "publisher": "24.kg",
+    "tier": 4,
+    "source_type": "telegram",
+    "languages": [
+      "ru",
+      "en"
+    ],
+    "urls": [],
+    "allowed_hosts": [
+      "t.me"
+    ],
+    "publisher_source": "news24"
+  },
+  {
+    "source_id": "telegram_akipress",
+    "publisher": "AKIpress",
+    "tier": 4,
+    "source_type": "telegram",
+    "languages": [
+      "ru",
+      "en"
+    ],
+    "urls": [],
+    "allowed_hosts": [
+      "t.me"
+    ],
+    "publisher_source": "akipress"
+  },
+  {
+    "source_id": "telegram_economist",
+    "publisher": "Economist.kg",
+    "tier": 4,
+    "source_type": "telegram",
+    "languages": [
+      "ru"
+    ],
+    "urls": [],
+    "allowed_hosts": [
+      "t.me"
+    ],
+    "publisher_source": "economist"
+  },
+  {
+    "source_id": "telegram_kaktus",
+    "publisher": "Kaktus Media",
+    "tier": 4,
+    "source_type": "telegram",
+    "languages": [
+      "ru"
+    ],
+    "urls": [],
+    "allowed_hosts": [
+      "t.me"
+    ],
+    "publisher_source": "kaktus"
+  }
+]

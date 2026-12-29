@@ -43,3 +43,30 @@ Scrapling 固定为 0.5.4。0.5 起移除了 DynamicFetcher，浏览器采集使
 按 Asia/Bishkek 自然日筛选，精确到日期的字段不补零点。无时区的发布时间按当地时间假设，首次发布属性未经独立证实。正文中的事件日期不参与筛选。API 新闻与独立网站并未证明同步，结果限实际访问的栏目。门户检查连续两个整页早于目标日及跨页顺序，议会置顶另算。此策略不能保证后面无异常补录。
 
 data/日期 下 summary.json 为各机构最后一次尝试，manifest.csv 为历次成功留存的并集。失败重跑仍可见旧记录，勿将两种计数相加。articles_discovered 是列表扫描量，含其他日期。articles_in_date_range 是正文有效的目标日记录次数，articles_downloaded 按机构和 ID 去重。languages 按有正文统计。raw 保存跨日分页和详情，articles 的 raw_files 可定位原件。银行无明确标题则留空。不同 ID 不凭标题合并。附件仅自动识别带文档扩展名的公开链接，缺少直链的元数据需复核。下载不解析正文。失败和栏目缺口查 errors，日期或正文不明查 needs_review.csv。不要并行启动多个写入同一天的进程。
+
+## 全来源历史回采
+
+建议从项目根目录运行，继续使用现有 `.venv/bin/python`。全来源默认使用 `data/<date>-full`。原有政府采集命令及历史目录仍可按原方式使用。
+
+```sh
+.venv/bin/python -B -m discovery.survey --date 2026-12-17 --output /tmp/undp-survey
+.venv/bin/python -B -m discovery.spotcheck --date 2026-12-17 --survey /tmp/undp-survey
+.venv/bin/python -B main.py --date 2026-12-17 --watchlist
+.venv/bin/python -B main.py --date 2026-12-17 --watchlist --source kabar
+.venv/bin/python -B main.py --date 2026-12-17 --tier 3
+.venv/bin/python -B main.py --date 2026-12-17 --watchlist --failed
+.venv/bin/python -B main.py --date 2026-12-17 --replay-baseline
+.venv/bin/python -B main.py --date 2026-12-17 --replay --tier 3
+.venv/bin/python -B main.py --date 2026-12-17 --export exports/undp_articles_2026-12-17.zip
+.venv/bin/python -B main.py --validate-zip exports/undp_articles_2026-12-17.zip
+```
+
+使用 `--survey-file /tmp/undp-survey/routes.json` 可传入本次调查。省略时读取交付时的调查证据。调查抓取的页面用于本机分析，URL 明细由报告引用。调查恢复参数 `--resume` 限同一日期及输出目录。清单由磁盘上的成功记录汇总，`last_attempt_new_records` 显示最近一次采集或回放写入的记录数。
+
+- `discovery/sources.json` 登记项目规格内的机构、媒体、查询和 Telegram 发布者。各来源的实测状态、公开入口及范围见 [全来源调查](docs/all_sources_access_report.md)。
+- `collectors/publisher.py` 读取已验证 RSS、按日归档、日期分页、站点地图或国别列表，回查发布正文和日期。候选无法通过时间、语言或标题核验时进入 `needs_review`。
+- `full.py` 按 Tier 和来源分发已接入的采集器，汇总未接入来源的调查状态。部分公开站点仍须实现日期归档或核实权限。失败重跑只能重新尝试已经接入的路径。
+- `storage/export.py` 创建轻量上传 ZIP，检查每篇文章的日期、来源、文件路径、正文状态及 SHA-256。原始响应和附件路径对应本地完整档案。
+- 选择器、RSS、XML 和出包测试可离线运行。站点覆盖以实际上一次调查及采集证据为准。
+
+相关附件下载仅限已验证的公开直链，未解析出可读 PDF 文本时上传包省略该文件。新闻记录按发布者和规范 URL 去重。未建立官方对应关系的语言版本保留独立记录。

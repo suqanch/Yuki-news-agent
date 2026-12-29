@@ -1,0 +1,45 @@
+{
+  "fixture_sha256": {
+    "/economy": "89881a53175cadc97bfb691bd3aeb98fd1ac0225cb1f4a8a735d84e2fb345d45",
+    "/nbkr": "b79e6abc25b5b1e0f28848bcc22cb3291cffa663a83784f788d22f12e2302e23",
+    "/knews": "2b3ec7cb0dcb4aed15534a7691444faa3e5bd9bf5160d3b03694c04fa878397c",
+    "/kabar": "4a1b251b05ec5bc451be82ac97cde71379121d5f6a6a189b24b7a837779321c5",
+    "/unct": "465530fba7fc4983121c9023f2c098d5b97f598835d15e90a69f90e73d92e337"
+  },
+  "methods": {
+    "httpx": {
+      "elapsed_ms": 28.76,
+      "requests": {
+        "/economy": 1,
+        "/nbkr": 1,
+        "/knews": 1,
+        "/kabar": 1,
+        "/unct": 1,
+        "/missing": 1
+      }
+    },
+    "fetcher_session": {
+      "elapsed_ms": 31.44,
+      "requests": {
+        "/economy": 1,
+        "/nbkr": 1,
+        "/knews": 1,
+        "/kabar": 1,
+        "/unct": 1,
+        "/missing": 1
+      }
+    },
+    "spider": {
+      "elapsed_ms": 130.14,
+      "requests": {
+        "/economy": 1,
+        "/nbkr": 1,
+        "/knews": 1,
+        "/kabar": 1,
+        "/unct": 1,
+        "/missing": 1
+      }
+    }
+  },
+  "comparison": "loopback raw response replay; no publication recall or production throughput claim"
+}
