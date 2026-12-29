@@ -22,7 +22,7 @@
 
 ## 爬虫运行演示
 
-[![UNDP 爬虫采集新闻并校验结果的终端动图](assets/readme/crawler-demo-preview.gif)](assets/readme/crawler-demo.mp4)
+https://github.com/user-attachments/assets/7d391954-6821-4d0f-a3d2-1f0784bc35ef
 
 [观看完整录像（1 分 40 秒，MP4）](assets/readme/crawler-demo.mp4) · 3 个来源的真实 48 小时采集 · 41 篇确认入窗 · 9 条待核
 

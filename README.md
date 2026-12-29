@@ -22,7 +22,7 @@ Kyrgyzstan · Government · Development Partnerships · Economy · Politics
 
 ## Live crawler demo
 
-[![Animated preview of the English UNDP crawler demo](assets/readme/crawler-demo-en-preview.gif)](assets/readme/crawler-demo-en.mp4)
+https://github.com/user-attachments/assets/7d842ab5-d98e-4740-98b7-572de9941844
 
 [Watch the full English recording (2:19, MP4)](assets/readme/crawler-demo-en.mp4) · 48-hour run across 3 sources · 41 articles in the window · 8 items for review
 
